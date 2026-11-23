@@ -1,0 +1,73 @@
+@@ n035 | outpatient
+{{DATE|2026-11-12}} Aile Hekimliği
+Hasta: {{PATIENT_NAME|Berkay Uysal}}, T.C. {{ID_NUMBER|10234567890}}, {{AGE|23 yaşında}}. Boğaz ağrısı ve ateş (38.2) şikayeti. Üst solunum yolu enfeksiyonu düşünüldü, antibiyotik yazılmadı, bol sıvı önerildi. 3 gün sonra kontrol.
+Hekim: {{PHYSICIAN_NAME|Deniz Karaman}}
+@@ n036 | outpatient
+ORTOPEDİ POLİKLİNİĞİ {{DATE|18.11.2026}}
+HASTA: {{PATIENT_NAME|MEHMET SARI}} BEY {{AGE|66 YAŞINDA}} - SAĞ DİZ AĞRISI 6 AYDIR, MERDİVEN ÇIKARKEN ARTIYOR
+MUAYENE: EKLEM ARALIĞINDA HASSASİYET, ROM KISITLI. DİREKT GRAFİ: GRADE 3 GONARTROZ
+PLAN: FTR, NSAİ, 1 AY SONRA KONTROL
+DR {{PHYSICIAN_NAME|ÖZLEM BAŞAR}}
+@@ n037 | outpatient
+{{INSTITUTION|Bursa Uludağ Üniversitesi Sağlık Uygulama ve Araştırma Merkezi}} Dermatoloji
+Tarih: {{DATE|10 Kasım 2026}}
+Hasta {{PATIENT_NAME|Sevgi Ceylan}} Hanım, {{AGE|35 yaşında}}, avukat. Yüzde ve kollarda 2 aydır kaşıntılı kızarıklık. Yeni kozmetik kullanımı yok. Yama testi planlandı. Randevu: {{PHONE|0 (224) 555 31 31}}. Adres teyidi: {{LOCATION|Nilüfer/Bursa}}.
+Doç. Dr. {{PHYSICIAN_NAME|Alper Işık}}
+@@ n038 | outpatient
+cocuk poliklinik {{DATE|19.11.26}}
+hst {{PATIENT_NAME|ali rıza}} {{AGE|4 yasinda}} ates ve oksuruk 3 gundur annesi {{PATIENT_NAME|fatoş yıldız}} soyluyor
+muayene: farinks hiperemik akciğer sesleri normal
+tedavi: antipiretik bol sivi
+kontrol gerekirse
+dr {{PHYSICIAN_NAME|kerem aksu}}
+@@ n039 | outpatient
+Göz Hastalıkları poliklinik. {{DATE|20/11/2026}}
+{{PATIENT_NAME|Tuncay Efe}}, {{AGE|71 yaşında}}, diyabetik, emekli. Sağ gözde 2 aydır görme azalması. Görme keskinliği sağ 0.3, sol 0.8. Fundus: makülada ödem. HbA1c 8.4. OCT önerildi.
+Tel {{PHONE|+90 (532) 555 66 77}}. Kimlik: {{ID_NUMBER|44556677889}}.
+Dr. {{PHYSICIAN_NAME|Nilgün Aral}}
+@@ n040 | outpatient
+Kontrol: Hasta 3. gün kontrolüne geldi. Ateşi düşmüş, öksürüğü azalmış. Akciğer sesleri doğal. İlaç tedavisine 5 gün daha devam. Şikayeti artarsa tekrar başvuracak.
+@@ n041 | discharge
+TABURCU ÖZETİ
+Tanı: Akut gastroenterit, hafif dehidratasyon. Öykü: 2 gündür süren ishal ve kusma. Seyir: 1 gün intravenöz sıvı tedavisi, oral alım başladıktan sonra taburcu edildi. Taburcu önerileri: sık ve az miktarda sıvı, hafif diyet. Ateş, kanlı dışkı veya idrar çıkışında azalma olursa tekrar başvuru.
+@@ n042 | discharge
+{{INSTITUTION|Adana Şehir Eğitim ve Araştırma Hastanesi}} Kardiyoloji Kliniği
+EPİKRİZ
+Hasta: {{PATIENT_NAME|Ramazan Karadağ}}   Doğum tarihi: {{DATE|04.07.1958}}   Yaş: {{AGE|68}}   Protokol: {{ID_NUMBER|2026/118245}}
+Yatış: {{DATE|09.11.2026}}   Taburcu: {{DATE|13.11.2026}}
+Yatış sebebi: göğüs ağrısı. Tanı: akut koroner sendrom, tek damar hastalığı. Yapılan işlem: koroner anjiyografi ve stent. Çıkış durumu: stabil. İlaçlar: asetilsalisilik asit, klopidogrel, statin. Kontrol: {{DATE|27.11.2026}} tarihinde Prof. Dr. {{PHYSICIAN_NAME|Erdem Soylu}}.
+İletişim: {{PHONE|0322 555 74 74}}
+@@ n043 | discharge
+Hasta {{PATIENT_NAME|Nurcan Altun}} ({{AGE|39 yaş}}), {{LOCATION|Bolu}} ilinde yaşayan, evli, iki çocuk annesi, öğretmen. {{DATE|2 Kasım 2026}} tarihinde şiddetli baş ağrısı ve kusma ile {{INSTITUTION|Bolu Abant İzzet Baysal Üniversitesi Eğitim ve Araştırma Hastanesi}} acil servisine başvurdu. Kranial BT ve MR normal bulundu, tanı migren olarak konuldu. 2 gün gözlem sonrası {{DATE|4 Kasım 2026}} tarihinde taburcu edildi. Eşi {{PATIENT_NAME|Sinan Altun}}'a bilgi verildi. Nöroloji kontrolü için Dr. {{PHYSICIAN_NAME|Pelin Gür}}'e yönlendirildi.
+@@ n044 | discharge
+taburcu ozeti
+hst: {{PATIENT_NAME|zehra kılıç}} {{AGE|45 y}} k  dosya {{ID_NUMBER|88123}}
+yatis {{DATE|10.11.26}} cikis {{DATE|12.11.26}}
+dx: akut pankreatit (safra taşına bağlı)  tdv: sıvı npo analjezi
+amilaz 1250 lipaz 3100  crp 80
+cikista ağrı yok oral alıyor
+kont: gen cer poli {{INSTITUTION|Edirne Sultan 1. Murad Devlet Hastanesi}} {{DATE|26.11.26}}
+dr {{PHYSICIAN_NAME|volkan ince}}
+@@ n045 | discharge
+EPİKRİZ ÖZETİ
+Hasta evli, ev hanımı, iki gündür süren karın ağrısı ile başvurmuş. Akut apandisit tanısıyla laparoskopik apendektomi uygulanmış. Postoperatif 2. gün oral alımı başlanmış, drenaj ihtiyacı olmamış. Postop 3. günde komplikasyonsuz taburcu edilmiştir. Dikişler 10. günde alınacaktır.
+@@ n046 | discharge
+{{INSTITUTION|Diyarbakır Gazi Yaşargil Eğitim ve Araştırma Hastanesi}} Çocuk Cerrahisi
+Hasta {{PATIENT_NAME|Barış Demirkan}}, {{AGE|11 yaşında}}, {{INSTITUTION|Cumhuriyet Ortaokulu}} 5. sınıf öğrencisi. {{DATE|06.11.2026}} tarihinde fıtık nedeniyle ameliyat edildi, {{DATE|07.11.2026}} tarihinde taburcu. Babası {{PATIENT_NAME|Selçuk Demirkan}} ile görüşüldü, tel {{PHONE|0412 555 82 82}}. Adres: {{LOCATION|Bağlar Mah. 12. Cad. No:8 Bağlar/Diyarbakır}}. Yara bakımı ve 1 hafta sonra kontrol için Op. Dr. {{PHYSICIAN_NAME|Zafer Yıldırım}}.
+@@ n047 | discharge
+{{INSTITUTION|İstanbul Bakırköy Dr. Sadi Konuk Eğitim ve Araştırma Hastanesi}} Anestezi ve Reanimasyon YBÜ
+Sayın {{PATIENT_NAME|Haluk Bozdoğan}}'ın ({{AGE|73 yaşında}}, T.C. {{ID_NUMBER|50123498765}}) yoğun bakım izlemi {{DATE|14.11.2026}} tarihinde sonlandırılmıştır. Pnömoni ve solunum yetmezliği nedeniyle 6 gün entübe izlenen hasta ekstübe edilerek servise devredilmiştir. Yakın bilgilendirme hattı: {{PHONE|0212 555 90 10 dahili 2210}}.
+Uzm. Dr. {{PHYSICIAN_NAME|Ceren Taner}}
+@@ n048 | radiology
+Obstetrik USG {{DATE|21.11.2026}} - {{INSTITUTION|İnönü Üniversitesi Turgut Özal Tıp Merkezi}}
+Hasta {{PATIENT_NAME|Gizem Arıkan}} ({{AGE|25 yaşında}}), G1P0. Tek canlı fetüs, 20 hafta 3 gün ile uyumlu. BPD 48 mm, FL 33 mm, tahmini ağırlık 340 gr. Plasenta anterior fundal, AFI normal. Yapısal anomali saptanmamıştır.
+Rapor eden: Dr. {{PHYSICIAN_NAME|Yasemin Çolak}}
+@@ n049 | radiology
+{{DATE|19.11.2026}} Beyin BT anjiyografi, {{INSTITUTION|Sivas Cumhuriyet Üniversitesi Sağlık Uygulama ve Araştırma Hastanesi}}
+Hasta: {{PATIENT_NAME|Vedat Kurt}} Bey, {{AGE|59 yaşında}}, ani başlangıçlı baş ağrısı. Protokol: {{ID_NUMBER|2026/ACİL-4471}}.
+Bulgular: Sol orta serebral arter bifurkasyonunda 6x5 mm boyunda sakküler anevrizma izlenmiştir. Subaraknoid kanama saptanmamıştır. Diğer intrakranial arterler açıktır.
+Sonuç: Sol MCA anevrizması. Nöroşirurji konsültasyonu önerilir. Rapor eden: Prof. Dr. {{PHYSICIAN_NAME|Haldun Sezgin}}
+@@ n050 | radiology
+{{DATE|22.11.2026}} Sağ femur direkt grafi (AP ve lateral)
+Hasta {{PATIENT_NAME|Kemal Çelik}}, {{AGE|48 y}} E, geçirilmiş femur kırığı. Sağ femur diafizinde çelik plak ve vidalar izlenmektedir, kırık hattında kallus oluşumu mevcuttur, implant gevşemesi yok. Çelik implant çevresinde lüsent halo saptanmamıştır.
+Rapor: Dr {{PHYSICIAN_NAME|Aylin Sarıkaya}}

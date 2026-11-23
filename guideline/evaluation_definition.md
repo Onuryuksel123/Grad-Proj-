@@ -63,3 +63,10 @@ Korpus sentetiktir. Sonuçlar gerçek klinik notlardaki başarıyı doğrudan ya
 - Girdi: gold JSONL ve tahmin JSONL (aynı `id` ve `text`).
 - Çıktı: tür bazında tablo (exact, partial, wrong type, miss, FP, strict P/R/F1, leak rate).
 - Aynı betik regex baseline ve (13. haftadan itibaren) BERTurk için kullanılır.
+
+## 9. Netleştirmeler (ilk ölçümden önce eklendi, 22.11.2026)
+
+Betiği yazarken tanımın iki yerde açık bıraktığı durum fark edildi. Henüz hiçbir sonuç raporlanmadığı için bu eklemeler önceki ölçümleri etkilemez. Bundan sonra değişmez.
+
+1. **Örtüşen ama hem türü hem sınırı farklı tahmin:** Wrong type sayılır (Bölüm 2'de sadece "sınırlar exact" yazıyordu). Miss değildir, çünkü gold varlıkla örtüşen bir tahmin vardır. Sızıntı olup olmadığı Bölüm 3'teki kurala göre ayrıca belirlenir.
+2. **Sızıntı kontrolünde boşluk karakterleri sayılmaz:** `Ahmet` ve `Yılmaz` ayrı ayrı maskelenmişse aradaki boşluk açıkta kalsa da sızıntı yoktur. Yalnızca boşluk olmayan karakterler kontrol edilir.

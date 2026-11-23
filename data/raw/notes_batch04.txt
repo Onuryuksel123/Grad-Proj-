@@ -1,0 +1,46 @@
+@@ n025 | radiology
+{{INSTITUTION|Karadeniz Teknik Üniversitesi Diş Hekimliği Fakültesi}} Oral Diagnoz ve Radyoloji
+Hasta: {{PATIENT_NAME|Cansu Yavuz}} ({{AGE|41 yaşında}}), Prot: {{ID_NUMBER|DHF-2026-5520}}, {{DATE|12.11.2026}}
+Tetkik: Konik ışınlı BT (KIBT, Planmeca ProMax 3D, Helsinki, Finlandiya), 0,2 mm kesit kalınlığı, aksiyal, koronal ve sagital düzlemler.
+Bulgular: Sol mandibular molar bölgede 7 mm çapında düzgün sınırlı radyolüsent lezyon izlenmiştir. Mandibular kanal ile ilişkisi yoktur.
+Yorum: Kistik lezyon lehine. Klinik korelasyon önerilir. Rapor eden: Dr. Öğr. Üyesi {{PHYSICIAN_NAME|Barış Taşkın}}
+@@ n026 | radiology
+{{INSTITUTION|Mersin Şehir Eğitim ve Araştırma Hastanesi}} Radyoloji
+{{DATE|13.11.2026}} Üst abdomen MR (T1, T2 ve difüzyon sekansları)
+Hasta {{PATIENT_NAME|Nuri Güler}}, {{AGE|Altmış üç yaşında}} erkek, 20 yıl önce safra kesesi ameliyatı geçirmiş. Karın ağrısı ve kilo kaybı ile gönderilmiş.
+Bulgular: Pankreas başında T1 hipointens, T2 hiperintens 28x24x22 mm boyutunda kitle izlenmiştir. Ana pankreas kanalı dilatedir (6 mm). Karaciğerde metastaz lehine lezyon saptanmamıştır.
+Rapor eden: Uzm. Dr. {{PHYSICIAN_NAME|Selim Aktaş}}
+@@ n027 | radiology
+dis merkez cd si ile gelen {{DATE|2.11.2026}} tarihli toraks bt
+{{PATIENT_NAME|Rabia Sönmez}} {{AGE|57y}} k
+sol ust lobda 14 mm spiküle nodül, mediastende 11 mm lenf nodu
+pet-bt onerilir
+yorum: dr {{PHYSICIAN_NAME|cem aydemir}}
+@@ n028 | radiology
+{{INSTITUTION|Eskişehir Şehir Hastanesi}} Radyoloji, randevu: {{PHONE|0222 555 20 20}}
+Tarih: {{DATE|15/11/2026}}   Hasta: {{PATIENT_NAME|Gamze Polat}}   Protokol: {{ID_NUMBER|USG-884412}}
+Tiroid USG: Sağ lobda 9 mm hipoekoik nodül, mikrokalsifikasyon yok, TI-RADS 3. Sol lob normal. Boyun lenf nodları reaktif görünümde.
+Öneri: 6 ay sonra kontrol.
+Rapor: {{PHYSICIAN_NAME|Ruhi Demirtaş}}
+@@ n029 | radiology
+Mamografi ({{DATE|16.11.2026}}), {{INSTITUTION|Ankara Bilkent Şehir Hastanesi}}
+Hasta {{PATIENT_NAME|Fadime Aslan}}, {{AGE|52 yaşında}}. Bilateral meme parankimi heterojen yoğun (ACR C). Sağ üst dış kadranda 8 mm düzgün sınırlı kitle. Bu yaş grubunda (50-69 yaş arası) benzer lezyonların çoğu benigndir. BI-RADS 3, 6 ay sonra kontrol.
+Rapor eden: Doç. Dr. {{PHYSICIAN_NAME|Mine Çağlar}}
+@@ n030 | radiology
+Panoramik grafi: Dört gömülü yirmi yaş dişi izlenmektedir. 38 ve 48 numaralı dişlerde mezioangüler impaksiyon, 18 ve 28 numaralı dişlerde vertikal pozisyon mevcuttur. Periapikal patoloji saptanmamıştır. Üç adet dolgulu diş izlenmiştir.
+@@ n031 | radiology
+{{INSTITUTION|Kayseri Şehir Hastanesi}} Çocuk Acil, {{DATE|18.11.2026}}
+Hasta {{PATIENT_NAME|Burak Tuna}} ({{AGE|Dokuz yaşında}}), annesi {{PATIENT_NAME|Güler Tuna}} eşliğinde geldi. Düşme sonrası sol el bileği ağrısı.
+Sol el bileği PA ve lateral grafi: Distal radius metafizinde kırık hattı izlenmektedir, açılanma yoktur. Büyüme plağı korunmuştur.
+@@ n032 | radiology
+{{INSTITUTION|Gaziantep Üniversitesi Şahinbey Araştırma ve Uygulama Hastanesi}} Radyoloji
+Hasta: {{PATIENT_NAME|Hakan Tosun}}, {{AGE|44 yaşında}}, {{DATE|14.11.2026}}, Prot: {{ID_NUMBER|4417209}}
+Batın BT (portal venöz faz): Mide korpusunda 18 mm çapında polipoid lezyon izlenmiştir (seri 4, imaj 112). Proksimal ince barsak ansları dilate değildir. Ek lezyon yok.
+İlk değerlendirmeyi yapan: Dr. {{PHYSICIAN_NAME|Tuba Sarı}}
+@@ n033 | outpatient
+{{DATE|20.11.2026}} Genel Cerrahi poliklinik
+{{PATIENT_NAME|İsmail Korkmaz}} {{AGE|58 yaşında}}, dışarıda çekilen batın BT raporunu getirdi (tarih {{DATE|11.11.2026}}, {{INSTITUTION|Özel Yaşam Tıp Merkezi}}). Raporda safra kesesinde 12 mm taş, koledokta 6 mm genişleme. Ağrısı 5 gündür var, ateşi yok. ERCP planlandı. Eşi {{PATIENT_NAME|Nevin Korkmaz}} bilgilendirildi, tel {{PHONE|0533 555 41 41}}.
+Dr. {{PHYSICIAN_NAME|Hüseyin Er}}
+@@ n034 | discharge
+EPİKRİZ {{INSTITUTION|Erzurum Şehir Hastanesi}} Üroloji Servisi
+Hasta {{PATIENT_NAME|Leyla Sevim}}, {{AGE|Seksen bir yaşında}} kadın, sol böbrek taşı ve idrar yolu enfeksiyonu ile {{DATE|05.11.2026}} tarihinde yatırıldı. Taş protokollü BT'de 11 mm taş saptandı. {{DATE|09.11.2026}} tarihinde üreteroskopik lazer litotripsi yapıldı, çift J stent takıldı. Taburcu: {{DATE|11.11.2026}}. Stent çıkarımı için {{DATE|Aralık 2026}} sonunda Dr. {{PHYSICIAN_NAME|Aslı Önal}}'a başvuracak. Hasta yakını (kızı) {{PATIENT_NAME|Melek Sevim}}, {{PHONE|0536 555 90 90}}. Dosya: {{ID_NUMBER|2026-U-3318}}.

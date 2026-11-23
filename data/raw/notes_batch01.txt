@@ -1,0 +1,47 @@
+@@ n001 | outpatient
+{{INSTITUTION|Ankara Şehir Hastanesi}} Kardiyoloji Polikliniği
+Tarih: {{DATE|14.10.2026}}   Prot: {{ID_NUMBER|2026/45812}}
+Hst. {{PATIENT_NAME|Ahmet Yılmaz}}, {{AGE|54 y.}} E. Göğüs ağrısı şikayeti ile başvurdu.
+TA: 140/90, nabız 82/dk. EKG: NSR.
+Plan: efor testi, 2 hf sonra kontrol. Gör: Dr. {{PHYSICIAN_NAME|Ayşe Kaya}}
+İletişim: {{PHONE|0532 123 45 67}}
+@@ n002 | outpatient
+{{DATE|12/11/26}} nöroloji poliklinik
+hst {{PATIENT_NAME|ayse demir}} {{AGE|38 yasinda}} bsvurdu bas agrisi 3 gundur var kusma yok
+muayene normal ilac yazildi 1 hf sonra kontrol
+dr {{PHYSICIAN_NAME|celik}}
+tel {{PHONE|05441234567}}
+@@ n003 | outpatient
+Hasta {{PATIENT_NAME|Kaya}}'nın demir eksikliği tetkikleri geldi. Hemoglobin 10.2, ferritin 8. {{AGE|47 yaşında}} kadın hasta {{LOCATION|Konya}}'dan geliyor. Kontrol {{DATE|Aralık 2026}}'da planlandı. Dr. {{PHYSICIAN_NAME|Mehmet Öz}}.
+@@ n004 | outpatient
+{{INSTITUTION|Ege Üniversitesi Hastanesi}} Çocuk Sağlığı ve Hastalıkları
+{{PATIENT_NAME|Elif Arslan}}, {{AGE|3 aylık}} kız bebek, annesi {{PATIENT_NAME|Fatma Arslan}} ile geldi. Ateş şikayeti 2 gündür. {{DATE|03.11.2026}}
+Öneri: bol sıvı, 48 saat sonra kontrol.
+Annenin tel: {{PHONE|+90 533 987 65 43}}
+Doç. Dr. {{PHYSICIAN_NAME|Hasan Aydın}}
+@@ n005 | outpatient
+Kontrol muayenesi. Şikayeti yok. TA 120/80, nabız 76. Mevcut tedaviye devam. 3 ay sonra kontrol.
+@@ n006 | discharge
+TABURCU ÖZETİ
+Hasta adı: {{PATIENT_NAME|Fatma Demir}}   Yaş: {{AGE|67}}   Dosya no: {{ID_NUMBER|PRT-2026-004512}}
+Yatış: {{DATE|03 Ekim 2026}}   Taburcu: {{DATE|09 Ekim 2026}}
+Kurum: {{INSTITUTION|Konya Şehir Hastanesi}}, Dahiliye Servisi
+Tanı: Pnömoni. Hasta {{LOCATION|Karatay/Konya}}'dan acil servise getirildi.
+Seyir: Antibiyoterapi ile klinik düzeldi. Taburcu sonrası kontrol: Dr. {{PHYSICIAN_NAME|Mehmet Öz}} poliklinikte.
+@@ n007 | discharge
+Hasta {{PATIENT_NAME|Mustafa Çelik}}, {{AGE|71 yaşında}} erkek, {{DATE|20.10.2026}} tarihinde {{INSTITUTION|İzmir Katip Çelebi Üniversitesi Atatürk Eğitim ve Araştırma Hastanesi}} acil servisine nefes darlığı ve göğüs ağrısı ile başvurmuştur. T.C. kimlik no: {{ID_NUMBER|31274958602}}. Öyküsünde hipertansiyon ve tip 2 diabetes mellitus mevcuttur. Yapılan tetkiklerde troponin yüksek saptanmış, koroner anjiyografi planlanmıştır. Anjiyografide tek damar hastalığı görülmüş, stent uygulanmıştır. Hasta {{DATE|24.10.2026}} tarihinde şifa ile taburcu edilmiştir. Kontrol için Prof. Dr. {{PHYSICIAN_NAME|Ali Yıldız}}'a başvurması önerilmiştir. Adres: {{LOCATION|Bornova Mah. 1203 Sok. No:7 Bornova/İzmir}}. İletişim: {{PHONE|0(232) 555-14-20}}.
+@@ n008 | discharge
+TABURCU OZETI
+HASTA: {{PATIENT_NAME|AYSE KARA}} {{AGE|29Y}} K
+DOSYA NO {{ID_NUMBER|45817}}
+YATIS {{DATE|1.11.26}} CIKIS {{DATE|5.11.26}}
+DX: AKUT APENDISIT. APENDEKTOMI YAPILDI. KOMPLIKASYON YOK.
+{{INSTITUTION|BURSA SEHIR HASTANESI}} GENEL CERRAHI
+CERRAH: OP DR {{PHYSICIAN_NAME|CAN YILMAZ}}
+@@ n009 | radiology
+{{INSTITUTION|Ege Üniversitesi Hastanesi}} Radyoloji
+Hasta: {{PATIENT_NAME|Yılmaz}}   {{ID_NUMBER|58203947116}}   Tetkik tarihi: {{DATE|14/10/26}}
+Toraks BT: Sağ akciğer alt lobda 12 mm nodül izlenmiştir. Plevral effüzyon yoktur.
+Öneri: 3 ay sonra kontrol BT. Rapor eden: Uzm. Dr. {{PHYSICIAN_NAME|Çelik}}
+@@ n010 | radiology
+Abdomen USG: Karaciğer boyutları normal, parankim ekosu homojendir. Safra kesesinde 8 mm taş izlenmiştir. Böbrekler normal boyuttadır, hidronefroz yoktur. Dalak normal. Serbest sıvı saptanmamıştır.

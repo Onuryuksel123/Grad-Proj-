@@ -1,0 +1,51 @@
+@@ n011 | outpatient
+{{DATE|05.11.2026}} Dahiliye poliklinik
+{{PATIENT_NAME|Hatice Aksoy}}, doğum tarihi {{DATE|12.03.1971}}, {{AGE|55 yaşında}}, evli, 2 çocuk annesi, öğretmen. Halsizlik ve çarpıntı şikayeti. TA 130/85. TSH istendi.
+Dr. {{PHYSICIAN_NAME|Burcu Tunç}}
+@@ n012 | outpatient
+Hst. {{PATIENT_NAME|Emre Şahin}} Bey, {{AGE|34 yaşında}}, bekar, inşaat işçisi. Bel ağrısı 2 aydır mevcut. Fizik muayenede lomber hassasiyet. Mart'ta MR çekilmişti, rapor yanında yok. Fizik tedavi önerildi.
+Randevu için {{INSTITUTION|Antalya Eğitim ve Araştırma Hastanesi}} santral: {{PHONE|0242 555 01 23 dahili 4821}}
+@@ n013 | outpatient
+acil servis {{DATE|7.11.2026}} saat 03:20
+{{PATIENT_NAME|Osman Tekin}} {{AGE|62 y}} E, emekli, dul. kolunda uyusma ve gögüs ağrısı ile geldi
+EKG çekildi ST değişikliği yok. troponin neg
+barkod 20261107032015 tetkikler gönderildi
+{{INSTITUTION|SBÜ Samsun EAH}} kardiyoloji ile konsülte edildi - Dr. {{PHYSICIAN_NAME|Levent Polat}}
+@@ n014 | outpatient
+{{DATE|10/11/26}} Kadın Doğum poliklinik. {{PATIENT_NAME|Zeynep Koç}} Hanım, {{AGE|28 yaşında}}, gebe 24. hafta. Eşi {{PATIENT_NAME|Mert Koç}} eşlik etti, mühendis.
+Adres: {{LOCATION|Çankaya Mah. Menekşe Sok. No:14 Daire:3 Çankaya/Ankara}}. Kontrol {{DATE|Aralık 2026}}. Tel {{PHONE|0505 555 01 99}}.
+@@ n015 | discharge
+EPİKRİZ
+{{INSTITUTION|Dokuz Eylül Üniversitesi Hastanesi}} Göğüs Hastalıkları Kliniği
+Hasta: {{PATIENT_NAME|Selin Bozkurt}}   Yaş: {{AGE|37}}   Doğum tarihi: {{DATE|22 Nisan 1989}}   T.C.: {{ID_NUMBER|27465830194}}
+Medeni durum: bekar. Meslek: hemşire. Yatış: {{DATE|28.10.2026}}   Çıkış: {{DATE|02.11.2026}}
+Tanı: Astım alevlenmesi. Yatış sebebi: nefes darlığı ve hışıltı. Tedavi: nebül, sistemik steroid. Çıkış durumu: şifa ile, SpO2 %96.
+İlaçlar: inhaler 2x1. Kontrol: Prof. Dr. {{PHYSICIAN_NAME|Orhan Sezer}}, 2 hafta sonra.
+Bilgi için: {{PHONE|0232 555 03 47}}
+@@ n016 | discharge
+Hasta {{PATIENT_NAME|Murat Erdem}}, {{AGE|45 yaşında}}, evli ve üç çocuk babası, {{LOCATION|Trabzon}}'da çiftçilik yapmaktadır. Protokol no: {{ID_NUMBER|2026/10-7731}}. {{DATE|15.10.2026}} tarihinde karın ağrısı ve bulantı şikayetiyle {{INSTITUTION|Trabzon Kanuni Eğitim ve Araştırma Hastanesi}} acil servisine başvurmuş, yapılan muayene ve görüntülemelerde akut kolesistit saptanmıştır. {{DATE|16.10.2026}} tarihinde laparoskopik kolesistektomi uygulanmıştır. Postoperatif dönemde komplikasyon gelişmemiştir. {{DATE|18.10.2026}} tarihinde taburcu edilmiştir. Hastanın kardeşi {{PATIENT_NAME|Cemal Erdem}} ile iletişim kurulabilir: {{PHONE|+90 535 555 12 34}}. Dikiş alma ve kontrol için Op. Dr. {{PHYSICIAN_NAME|Neslihan Acar}}'a başvurması önerilmiştir.
+@@ n017 | discharge
+taburcu notu
+hst {{PATIENT_NAME|Gül Özkan}} {{AGE|8 yasinda}} kz, {{INSTITUTION|Ataturk Ilkokulu}} 2. sinif ogrencisi
+{{DATE|01.11.26}} yatis, {{DATE|04.11.26}} cikis, dx pnomoni, iv abx 3 gun, ates dustu
+anne {{PATIENT_NAME|Hülya Özkan}} bilgilendirildi tel {{PHONE|0 532 555 77 66}}
+kontrol {{INSTITUTION|Gazi Üniv Hast}} cocuk poli, 1 hf sonra
+dr {{PHYSICIAN_NAME|Tolga Karaca}}
+@@ n018 | radiology
+{{INSTITUTION|Hacettepe Üniversitesi Hastaneleri}} Radyoloji Anabilim Dalı
+Hasta: {{PATIENT_NAME|Kemal Aydoğan}}   Yaş: {{AGE|58}}   Protokol: {{ID_NUMBER|RAD-2026-118842}}
+Tetkik: Beyin MR   Tarih: {{DATE|09.11.2026}}
+Klinik bilgi: Baş dönmesi, hipertansiyon öyküsü, emekli öğretmen.
+Bulgular: Bilateral periventriküler beyaz cevherde kronik iskemik değişiklikler izlenmektedir. Kitle lezyonu veya akut diffüzyon kısıtlaması saptanmamıştır.
+Sonuç: Kronik mikroanjiyopatik değişiklikler. Klinik korelasyon önerilir.
+Rapor eden: Doç. Dr. {{PHYSICIAN_NAME|Pınar Güneş}}
+@@ n019 | radiology
+{{DATE|11/11/26}} PA akciğer grafisi
+hasta {{PATIENT_NAME|ece yurt}} {{AGE|19 yaşında}}
+sağ alt zonda konsolidasyon alanı, plevral sıvı yok, kalp boyutu normal
+pnömoni ile uyumlu, antibiyoterapi sonrası kontrol önerilir
+dr {{PHYSICIAN_NAME|tuğba ak}}
+@@ n020 | radiology
+Klinik bilgi: Demir eksikliği anemisi öyküsü mevcut.
+Üst abdomen BT (kontrastlı): Karaciğer morfolojisi ve boyutu normaldir. Safra yolları ve pankreas normaldir. Dalak ve her iki adrenal bez normaldir. Her iki böbrekte kontrast tutulumu simetriktir. Batın içinde serbest sıvı veya patolojik boyutta lenf nodu saptanmamıştır.
+Sonuç: Normal üst abdomen BT.

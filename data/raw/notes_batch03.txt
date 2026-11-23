@@ -1,0 +1,17 @@
+@@ n021 | discharge
+{{INSTITUTION|Antalya Eğitim ve Araştırma Hastanesi}} Yenidoğan Yoğun Bakım Ünitesi (YYBÜ)
+Bebek {{PATIENT_NAME|Elif Yıldırım}}, {{DATE|03.11.2026}} tarihinde 34. gebelik haftasında, 2075 gr olarak sezaryenle doğdu. Annesi {{PATIENT_NAME|Seda Yıldırım}} ({{AGE|28 yaşında}}), ikiz gebelik. Tanı: Trunkus arteriozus tip 1 (TA). Postnatal 3. günde cerrahi girişim uygulandı, postop 12. günden itibaren oral beslenmeye geçildi. Taburcu: {{DATE|21.11.2026}}.
+@@ n022 | outpatient
+{{DATE|17.11.2026}} Kadın Doğum poliklinik, Prot: {{ID_NUMBER|2026/G-30412}}
+{{PATIENT_NAME|Derya Kılıç}} {{AGE|30 y}}, G1P0, ikiz gebelik 31. hafta. Kontrolde fundus yüksekliği uyumlu. USG: her iki fetüs vertex, tahmini kilo 1650 gr ve 1700 gr. TA 110/70.
+Doğum planı: 34. haftada sezaryen. Dr. {{PHYSICIAN_NAME|Gökhan Baran}}
+@@ n023 | discharge
+yenidogan taburcu
+bb {{PATIENT_NAME|Yusuf Çakır}}, {{DATE|09.11.26}} dogum, 36 hf, 2480 gr, sezaryen, {{AGE|13 gunluk}} taburcu {{DATE|22.11.26}}
+fototerapi 48 saat, bilirubin 14.2 -> 9.8
+anne {{PATIENT_NAME|Esra Çakır}} {{AGE|31 yasinda}} tel {{PHONE|05449990011}}
+kontrol {{INSTITUTION|Dokuz Eylul Univ Hast}} yenidogan poli 1 hf sonra
+dr {{PHYSICIAN_NAME|Fikret Ay}}
+@@ n024 | outpatient
+{{INSTITUTION|Muğla Sıtkı Koçman Üniversitesi Eğitim ve Araştırma Hastanesi}} Çocuk poliklinik, {{DATE|19.11.2026}}
+Bebek kontrolü. {{PATIENT_NAME|Mina Doğan}} {{AGE|6 aylık}}, annesi {{PATIENT_NAME|Aylin Doğan}} ile geldi, anne {{AGE|26 yaşında}}, ev hanımı. Doğum kilosu 3150 gr, şu an 7400 gr. Aşıları takvime uygun, 2. doz karma aşı yapıldı. Ek gıdaya 4. aydan itibaren başlanmış. Kontrol 2 ay sonra.
