@@ -8,6 +8,7 @@ Girdi: iki JSONL dosyasi. Her satir {id, text, entities[{start,end,label}]}.
 Kullanim:
     python eval/evaluate.py gold.jsonl tahmin.jsonl
     python eval/evaluate.py gold.jsonl tahmin.jsonl --show-errors
+    python eval/evaluate.py gold.jsonl tahmin.jsonl --labels PHONE,ID_NUMBER,DATE
 """
 import argparse
 import json
@@ -114,20 +115,23 @@ def row(name, c):
             f"{c['miss']:>6}{c['fp']:>5}{p:>8.3f}{r:>7.3f}{f:>7.3f}{leak:>9.1f}")
 
 
-def print_report(per, n_notes):
+def print_report(per, n_notes, labels=None):
+    labels = labels or LABELS
     head = (f"{'Tur':<22}{'Gold':>5}{'Exact':>7}{'Partial':>8}{'Wrong':>7}"
             f"{'Miss':>6}{'FP':>5}{'P':>8}{'R':>7}{'F1':>7}{'Leak%':>9}")
     print(f"{n_notes} not degerlendirildi\n")
     print(head)
     print("-" * len(head))
-    for l in LABELS:
+    for l in labels:
         print(row(l, per[l]))
     print("-" * len(head))
-    print(row("GENEL", total(per, LABELS)))
-    names = total(per, NAME_TYPES)
-    miss = 100 * names["miss"] / names["gold"] if names["gold"] else 0.0
-    leak = 100 * names["leak"] / names["gold"] if names["gold"] else 0.0
-    print(f"\nIsim turleri (hasta + hekim): gold={names['gold']}  miss orani={miss:.1f}%  sizinti orani={leak:.1f}%")
+    print(row("GENEL", total(per, labels)))
+    name_labels = [l for l in NAME_TYPES if l in labels]
+    if name_labels:
+        names = total(per, name_labels)
+        miss = 100 * names["miss"] / names["gold"] if names["gold"] else 0.0
+        leak = 100 * names["leak"] / names["gold"] if names["gold"] else 0.0
+        print(f"\nIsim turleri (hasta + hekim): gold={names['gold']}  miss orani={miss:.1f}%  sizinti orani={leak:.1f}%")
     print("Not: birincil olcut Recall ve Leak%, F1 ikincildir (evaluation_definition.md Bolum 5).")
 
 
@@ -135,11 +139,21 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("gold")
     ap.add_argument("pred")
+    ap.add_argument("--labels", help="virgulle ayrilmis turler; yalnizca bunlar olculur (ornek: PHONE,DATE)")
     ap.add_argument("--show-errors", action="store_true", help="kacirilan ve fazladan bulunan varliklari listele")
     ap.add_argument("--max-errors", type=int, default=60)
     args = ap.parse_args()
 
     gold, pred = load(args.gold), load(args.pred)
+    labels = LABELS
+    if args.labels:
+        labels = [l.strip() for l in args.labels.split(",")]
+        bad = [l for l in labels if l not in LABELS]
+        if bad:
+            sys.exit(f"bilinmeyen tur: {bad}")
+        for recs in (gold, pred):
+            for r in recs.values():
+                r["entities"] = [e for e in r["entities"] if e["label"] in labels]
     extra = set(pred) - set(gold)
     if extra:
         print(f"UYARI: tahminde olup gold'da olmayan id'ler yok sayildi: {sorted(extra)[:5]}", file=sys.stderr)
@@ -148,7 +162,7 @@ def main():
         print(f"UYARI: {len(missing)} not icin tahmin yok, bos sayildi", file=sys.stderr)
 
     per, details = evaluate(gold, pred)
-    print_report(per, len(gold))
+    print_report(per, len(gold), labels)
 
     if args.show_errors:
         print(f"\nHatalar (ilk {args.max_errors}):")
