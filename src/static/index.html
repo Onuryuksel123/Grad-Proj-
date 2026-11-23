@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Türkçe Klinik Metin De-identification</title>
+<style>
+  body { font-family: sans-serif; margin: 1rem; }
+  textarea { width: 100%; height: 9rem; font-family: monospace; }
+  .panels { display: flex; gap: 1rem; margin-top: 1rem; flex-wrap: wrap; }
+  .panel { flex: 1 1 20rem; min-width: 0; }
+  pre { border: 1px solid #888; padding: .5rem; min-height: 6rem; white-space: pre-wrap; word-break: break-word; margin: 0; }
+  mark { background: #ffe066; color: inherit; }
+  table { border-collapse: collapse; margin-top: .5rem; }
+  td, th { border: 1px solid #888; padding: .2rem .5rem; text-align: left; }
+  #status { margin-left: .5rem; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #1b1b1b; color: #eee; }
+    textarea { background: #111; color: #eee; }
+    mark { background: #8a6d00; }
+  }
+</style>
+</head>
+<body>
+<h1>Klinik Not Maskeleme</h1>
+<p>Bir klinik not yapıştırın, kişisel bilgiler maskelensin. (İskelet sürümü: yalnızca telefon, kimlik/protokol numarası ve tarih.)</p>
+
+<textarea id="input">Hst. Ahmet Yılmaz, 54 y. E. Göğüs ağrısı şikayeti ile başvurdu.
+Tarih: 14.10.2026   Prot: 2026/45812
+TA: 140/90. Kontrol 2 hf sonra.
+İletişim: 0532 123 45 67, T.C. 31274958602</textarea>
+<br>
+<button id="go">Maskele</button><span id="status"></span>
+
+<div class="panels">
+  <div class="panel"><h3>Orijinal (bulunanlar işaretli)</h3><pre id="original"></pre></div>
+  <div class="panel"><h3>Maskeli</h3><pre id="masked"></pre></div>
+</div>
+
+<h3>Bulunan varlıklar</h3>
+<table id="entities"><thead><tr><th>Tür</th><th>Metin</th><th>Konum</th></tr></thead><tbody></tbody></table>
+
+<script>
+const $ = (id) => document.getElementById(id);
+
+function renderOriginal(text, entities) {
+  const pre = $("original");
+  pre.textContent = "";
+  let pos = 0;
+  for (const e of entities) {
+    pre.appendChild(document.createTextNode(text.slice(pos, e.start)));
+    const m = document.createElement("mark");
+    m.title = e.label;
+    m.textContent = text.slice(e.start, e.end);
+    pre.appendChild(m);
+    pos = e.end;
+  }
+  pre.appendChild(document.createTextNode(text.slice(pos)));
+}
+
+function renderEntities(entities) {
+  const tbody = $("entities").querySelector("tbody");
+  tbody.textContent = "";
+  for (const e of entities) {
+    const tr = document.createElement("tr");
+    for (const v of [e.label, e.text, e.start + "–" + e.end]) {
+      const td = document.createElement("td");
+      td.textContent = v;
+      tr.appendChild(td);
+    }
+    tbody.appendChild(tr);
+  }
+}
+
+async function run() {
+  const text = $("input").value;
+  $("status").textContent = "";
+  if (!text.trim()) { $("status").textContent = "Lütfen bir metin girin."; return; }
+  try {
+    const res = await fetch("/mask", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ text }),
+    });
+    if (!res.ok) throw new Error("Sunucu hatası: " + res.status);
+    const data = await res.json();
+    renderOriginal(data.original, data.entities);
+    $("masked").textContent = data.masked;
+    renderEntities(data.entities);
+    $("status").textContent = data.entities.length + " varlık bulundu, " + data.elapsed_ms + " ms";
+  } catch (err) {
+    $("status").textContent = "Hata: " + err.message;
+  }
+}
+
+$("go").addEventListener("click", run);
+</script>
+</body>
+</html>

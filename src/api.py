@@ -4,13 +4,15 @@
 Baslatma (proje ana klasorunden):
     uvicorn src.api:app --reload --host 0.0.0.0 --port 8000
 
-Sonra tarayicida:  http://localhost:8000/docs  (kendi kendine olusan deneme sayfasi)
+Sonra tarayicida:  http://localhost:8000/      (web sayfasi)
+                   http://localhost:8000/docs  (API deneme sayfasi)
 """
 import os
 import sys
 import time
 
 from fastapi import FastAPI
+from fastapi.responses import FileResponse
 from pydantic import BaseModel, Field
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -21,6 +23,15 @@ app = FastAPI(
     description="Klinik nottaki kisisel bilgileri bulup maskeler. Iskelet surumu: yalnizca PHONE, ID_NUMBER, DATE (regex).",
     version="0.1.0",
 )
+
+
+STATIC_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "static")
+
+
+@app.get("/", include_in_schema=False)
+def index():
+    """Web sayfasi."""
+    return FileResponse(os.path.join(STATIC_DIR, "index.html"))
 
 
 class MaskRequest(BaseModel):
