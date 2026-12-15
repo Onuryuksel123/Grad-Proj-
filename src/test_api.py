@@ -23,6 +23,8 @@ check("health 200 ve ok", r.status_code == 200 and r.json() == {"status": "ok"})
 r = client.get("/")
 check("ana sayfa 200 ve html", r.status_code == 200 and "<textarea" in r.text and 'id="go"' in r.text)
 
+check("sayfada dosya girisi var", 'type="file"' in r.text and 'id="download"' in r.text)
+
 text = "Tel: 0532 123 45 67, tarih 14.10.2026, Prot: 2026/45812."
 r = client.post("/mask", json={"text": text})
 d = r.json()

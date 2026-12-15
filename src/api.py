@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Maskeleme API'si (hafta 8 iskeleti).
+"""Maskeleme API'si (hafta 8 iskeleti; hafta 13: web sayfasinda dosya girisi).
 
 Baslatma (proje ana klasorunden):
     uvicorn src.api:app --reload --host 0.0.0.0 --port 8000

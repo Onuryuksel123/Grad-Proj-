@@ -23,14 +23,16 @@
 </head>
 <body>
 <h1>Klinik Not Maskeleme</h1>
-<p>Bir klinik not yapıştırın, kişisel bilgiler maskelensin. (İskelet sürümü: yalnızca telefon, kimlik/protokol numarası ve tarih.)</p>
+<p>Bir klinik not yapıştırın ya da bir <b>.txt dosyası</b> yükleyin; kişisel bilgiler maskelensin. Sekiz tür aranır (hasta adı, hekim adı, tarih, yaş, kimlik/protokol no, telefon, kurum, konum). Yöntem: kural tabanlı (regex v1). Gerçek hasta verisi girmeyin, yalnızca sentetik metin.</p>
+<p><label>Dosya: <input type="file" id="file" accept=".txt,text/plain"></label>
+<span id="fileinfo"></span></p>
 
 <textarea id="input">Hst. Ahmet Yılmaz, 54 y. E. Göğüs ağrısı şikayeti ile başvurdu.
 Tarih: 14.10.2026   Prot: 2026/45812
 TA: 140/90. Kontrol 2 hf sonra.
 İletişim: 0532 123 45 67, T.C. 31274958602</textarea>
 <br>
-<button id="go">Maskele</button><span id="status"></span>
+<button id="go">Maskele</button> <button id="download" disabled>Maskeli metni indir (.txt)</button><span id="status"></span>
 
 <div class="panels">
   <div class="panel"><h3>Orijinal (bulunanlar işaretli)</h3><pre id="original"></pre></div>
@@ -86,12 +88,47 @@ async function run() {
     const data = await res.json();
     renderOriginal(data.original, data.entities);
     $("masked").textContent = data.masked;
+    lastMasked = data.masked;
+    $("download").disabled = false;
     renderEntities(data.entities);
-    $("status").textContent = data.entities.length + " varlık bulundu, " + data.elapsed_ms + " ms";
+    const counts = {};
+    for (const e of data.entities) counts[e.label] = (counts[e.label] || 0) + 1;
+    const summary = Object.entries(counts).map(([k, v]) => k + " " + v).join(", ");
+    $("status").textContent = data.entities.length + " varlık bulundu" + (summary ? " (" + summary + ")" : "") + ", " + data.elapsed_ms + " ms";
   } catch (err) {
     $("status").textContent = "Hata: " + err.message;
   }
 }
+
+let lastMasked = "";
+let baseName = "not";
+
+// dosya yukleme: dosya tarayicida okunur, metin kutusuna konur ve otomatik maskelenir
+$("file").addEventListener("change", async (ev) => {
+  const f = ev.target.files[0];
+  if (!f) return;
+  $("fileinfo").textContent = "";
+  if (f.size > 200000) { $("fileinfo").textContent = "Dosya çok büyük (en fazla ~200 KB)."; ev.target.value = ""; return; }
+  try {
+    const buf = await f.arrayBuffer();
+    const text = new TextDecoder("utf-8", { fatal: true }).decode(buf);
+    $("input").value = text;
+    baseName = f.name.replace(/\.[^.]*$/, "") || "not";
+    $("fileinfo").textContent = f.name + " (" + text.length + " karakter)";
+    await run();
+  } catch (err) {
+    $("fileinfo").textContent = "Dosya UTF-8 metin olarak okunamadı.";
+  }
+});
+
+$("download").addEventListener("click", () => {
+  const blob = new Blob([lastMasked], { type: "text/plain;charset=utf-8" });
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = baseName + ".maskeli.txt";
+  a.click();
+  URL.revokeObjectURL(a.href);
+});
 
 $("go").addEventListener("click", run);
 </script>
