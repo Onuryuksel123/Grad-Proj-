@@ -1,0 +1,17 @@
+40 not degerlendirildi
+
+Tur                    Gold  Exact Partial  Wrong  Miss   FP       P      R     F1    Leak%
+-------------------------------------------------------------------------------------------
+PATIENT_NAME             46     40       6      0     0    0   0.816  0.870  0.842      2.2
+PHYSICIAN_NAME           25     23       1      0     1    0   0.852  0.920  0.885      4.0
+DATE                     35     33       2      0     0    0   0.943  0.943  0.943      5.7
+AGE                      32     27       1      0     4    0   0.964  0.844  0.900     15.6
+ID_NUMBER                 9      4       5      0     0    0   0.400  0.444  0.421     55.6
+PHONE                    14     13       0      0     1    0   1.000  0.929  0.963      7.1
+INSTITUTION              13     11       2      0     0    1   0.786  0.846  0.815      7.7
+LOCATION                  6      5       0      0     1    1   0.714  0.833  0.769     16.7
+-------------------------------------------------------------------------------------------
+GENEL                   180    156      17      0     7    2   0.852  0.867  0.860      9.4
+
+Isim turleri (hasta + hekim): gold=71  miss orani=1.4%  sizinti orani=2.8%
+Not: birincil olcut Recall ve Leak%, F1 ikincildir (evaluation_definition.md Bolum 5).

@@ -1,0 +1,45 @@
+cihaz: CPU (x86_64, 1 thread)
+egitim 60 not, puanlama 40 not (ikisi de DEV; sonuc dogruluk iddiasi degildir)
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights:  40%|████      | 79/197 [00:00<00:00, 741.02it/s]Loading weights:  79%|███████▉  | 156/197 [00:00<00:00, 757.15it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 640.17it/s]
+[transformers] [1mBertForTokenClassification LOAD REPORT[0m from: dbmdz/bert-base-turkish-cased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+bert.pooler.dense.bias                     | UNEXPECTED | 
+bert.pooler.dense.weight                   | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+classifier.bias                            | MISSING    | 
+classifier.weight                          | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+epok 1/3: 42.08 sn, ortalama kayip 1.5488
+epok 2/3: 38.43 sn, ortalama kayip 0.3305
+epok 3/3: 38.27 sn, ortalama kayip 0.144
+
+epok basina ortalama 39.59 sn (CPU (x86_64, 1 thread)), tahmin 143.0 ms/not
+40 not degerlendirildi
+
+Tur                    Gold  Exact Partial  Wrong  Miss   FP       P      R     F1    Leak%
+-------------------------------------------------------------------------------------------
+PATIENT_NAME             46     40       6      0     0    0   0.816  0.870  0.842      2.2
+PHYSICIAN_NAME           25     23       1      0     1    0   0.852  0.920  0.885      4.0
+DATE                     35     33       2      0     0    0   0.943  0.943  0.943      5.7
+AGE                      32     27       1      0     4    0   0.964  0.844  0.900     15.6
+ID_NUMBER                 9      4       5      0     0    0   0.400  0.444  0.421     55.6
+PHONE                    14     13       0      0     1    0   1.000  0.929  0.963      7.1
+INSTITUTION              13     11       2      0     0    1   0.786  0.846  0.815      7.7
+LOCATION                  6      5       0      0     1    1   0.714  0.833  0.769     16.7
+-------------------------------------------------------------------------------------------
+GENEL                   180    156      17      0     7    2   0.852  0.867  0.860      9.4
+
+Isim turleri (hasta + hekim): gold=71  miss orani=1.4%  sizinti orani=2.8%
+Not: birincil olcut Recall ve Leak%, F1 ikincildir (evaluation_definition.md Bolum 5).
+
+cikti klasoru: model/runs/cased

@@ -1,0 +1,32 @@
+{
+  "model": "dbmdz/bert-base-turkish-cased",
+  "device": "CPU (x86_64, 1 thread)",
+  "parameters": 110039825,
+  "n_train": 60,
+  "n_eval": 40,
+  "epochs": 3,
+  "batch_size": 4,
+  "lr": 5e-05,
+  "max_len": 128,
+  "seed": 13,
+  "notes_over_max_len": 6,
+  "epoch_seconds": [
+    42.08,
+    38.43,
+    38.27
+  ],
+  "mean_epoch_seconds": 39.59,
+  "epoch_mean_loss": [
+    1.5488,
+    0.3305,
+    0.144
+  ],
+  "predict_seconds": 5.72,
+  "predict_ms_per_note": 143.0,
+  "versions": {
+    "python": "3.14.2",
+    "torch": "2.15.0+cu132",
+    "transformers": "5.27.1"
+  },
+  "note": "Iskelet kosusu: dogruluk iddiasi yoktur."
+}
