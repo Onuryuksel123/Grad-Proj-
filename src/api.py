@@ -20,7 +20,7 @@ from regex_masker import find_entities, mask_text  # noqa: E402
 
 app = FastAPI(
     title="Turkce Klinik Metin De-identification API",
-    description="Klinik nottaki kisisel bilgileri bulup maskeler. Iskelet surumu: yalnizca PHONE, ID_NUMBER, DATE (regex).",
+    description="Klinik nottaki kisisel bilgileri bulup maskeler. Regex v1: sekiz tur (kurallar dev notlarina bakilarak yazildi; dev sonuclari iyimserdir).",
     version="0.1.0",
 )
 

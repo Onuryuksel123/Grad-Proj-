@@ -241,3 +241,8 @@ Aşağıdaki dört madde danışmana sorulmadı. Genel ölçüt (kural 21) uygul
 - **v2 taslak (batch 3, n021-n024):** genel kural 18 eklendi; kural 7 yakının yaşını kapsayacak şekilde güncellendi; kenar durumları #24-#27 eklendi; #A7 açıldı.
 - **v2 taslak (batch 2, n011-n020):** genel kurallar 16-17 eklendi; DATE tablosuna doğum tarihi eklendi; kenar durumları #15-#23 eklendi; #A1-#A4 geçici kararlarla uygulandı; #A6 açıldı.
 - **v2 taslak (batch 1 incelemesi):** genel kurallar 8-15 eklendi; AGE için alan etiketi ve süre ayrımı eklendi; kenar durumları günlüğü dolduruldu (#1-#14); açık maddeler #A1-#A5 yazıldı.
+
+### Changelog — 15.12.2026 (regex v1)
+- `src/regex_masker.py` artık sekiz türü de kapsıyor (AGE, INSTITUTION, LOCATION, PATIENT_NAME, PHYSICIAN_NAME eklendi). İsim ve konum kuralları ipucu tabanlı (Dr., Hasta, Annesi, Adres:, il listesi).
+- Kurallar geliştirme (dev) notlarındaki bağlamlara bakılarak yazıldı ve iki tur dev hata analiziyle düzeltildi; dev sonuçları iyimserdir. Gerçek ölçüm donmuş kurallarla üretilecek test setinde yapılacak.
+- Kod kuralları kılavuzu değiştirmedi; yalnızca A8 (üretici firma yeri etiketsiz) ve B1 (bölge adı etiketsiz) için negatif örnek eklendi (`eval/probes.jsonl`).

@@ -16,7 +16,7 @@ Sentetik Türkçe klinik notlarda kişisel bilgileri (8 tür) bulup maskeleyen s
 pip install -r requirements.txt
 uvicorn src.api:app --host 0.0.0.0 --port 8000     # web sayfası: /, API belgeleri: /docs
 
-python eval/evaluate.py data/annotated/gold_dev.jsonl data/predictions/regex_v0_dev200.jsonl --labels PHONE,ID_NUMBER,DATE
+python eval/evaluate.py data/annotated/gold_dev.jsonl data/predictions/regex_v1_dev200.jsonl
 python eval/test_evaluate.py && python src/test_api.py && python eval/test_probes.py
 ```
 
