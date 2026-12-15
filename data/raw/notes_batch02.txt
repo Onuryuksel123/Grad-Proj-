@@ -9,7 +9,7 @@ Randevu için {{INSTITUTION|Antalya Eğitim ve Araştırma Hastanesi}} santral: 
 acil servis {{DATE|7.11.2026}} saat 03:20
 {{PATIENT_NAME|Osman Tekin}} {{AGE|62 y}} E, emekli, dul. kolunda uyusma ve gögüs ağrısı ile geldi
 EKG çekildi ST değişikliği yok. troponin neg
-barkod 20261107032015 tetkikler gönderildi
+barkod {{ID_NUMBER|20261107032015}} tetkikler gönderildi
 {{INSTITUTION|SBÜ Samsun EAH}} kardiyoloji ile konsülte edildi - Dr. {{PHYSICIAN_NAME|Levent Polat}}
 @@ n014 | outpatient
 {{DATE|10/11/26}} Kadın Doğum poliklinik. {{PATIENT_NAME|Zeynep Koç}} Hanım, {{AGE|28 yaşında}}, gebe 24. hafta. Eşi {{PATIENT_NAME|Mert Koç}} eşlik etti, mühendis.

@@ -1,0 +1,60 @@
+@@ n175 | outpatient
+Hematoloji. {{PATIENT_NAME|Demir Aksu}}, {{AGE|27 yaşında}}, halsizlik ve saç dökülmesi. Hemoglobin 10.1, ferritin 6. Demir eksikliği anemisi, oral demir 3 ay. Adet düzeni sorgulandı. Kontrol {{DATE|10.01.2027}}. Dr. {{PHYSICIAN_NAME|Selma Taşkın}}
+@@ n176 | outpatient
+Aile hekimliği. {{PATIENT_NAME|Yıldız}} Hanım, {{AGE|61 yaşında}}, tansiyon takibi için geldi. Ölçümler 135/85 civarı, ilaç dozu aynı. Kolesterol yüksek, diyet önerildi. Kontrol 3 ay sonra. Sağlık ocağı hemşiresi {{PHYSICIAN_NAME|Dilek Sağır}} aşı takvimini açıkladı.
+@@ n177 | outpatient
+Dermatoloji. {{PATIENT_NAME|Cemre Uyar}}, {{AGE|32 yaşında}}. Bacaklarda ağrılı kırmızı nodüller, eritema nodozum düşünüldü. Streptokok ve tüberküloz açısından tetkik istendi. Bu tablo Brezilya'dan bildirilen serilerde de sarkoidoz ile ilişkilendirilmiş. {{LOCATION|Ataşehir/İstanbul}}'da yaşıyor. Kontrol {{DATE|15 Aralık 2026}}. Uzm. Dr. {{PHYSICIAN_NAME|Başak Altın}}
+@@ n178 | outpatient
+KAYIT: Hasta {{PATIENT_NAME|Remzi Berk}}, T.C. Kimlik: {{ID_NUMBER|123 456 789 01}}. Tel {{PHONE|532 555 40 08}}. {{AGE|56 yaşında}}, sırt ağrısı, 2 hf. Kas gevşetici ve fizik tedavi. Kontrol {{DATE|14.Ekim.2027}}. Dr. {{PHYSICIAN_NAME|Eren Başaran}}
+@@ n179 | outpatient
+Sevk yazısı. Sayın Meslektaşım, {{PATIENT_NAME|Nadide Koçak}} ({{AGE|45 yaşında}}), 3 aydır sol memede ele gelen kitle şikayeti ile başvurdu. Muayenede 2 cm sert kitle mevcut, USG ve mamografi istendi. Meme cerrahisi değerlendirmesi için {{INSTITUTION|Ankara Üniversitesi Tıp Fakültesi Hastanesi}}'ne sevk edilmiştir. Hasta {{LOCATION|Polatlı/Ankara}}'da oturmaktadır. Saygılarımla, Dr. {{PHYSICIAN_NAME|Ümit Çalışkan}}
+@@ n180 | outpatient
+Telefon görüşmesi {{DATE|09.12.2026}}. Hasta {{PATIENT_NAME|Ferit Güler}}'in kızı {{PATIENT_NAME|Berna Güler}} aradı, babası {{AGE|78 yaşında}}, dün geceden beri idrar yapamıyormuş. Acile gelmesi önerildi. Geri arama numarası {{PHONE|0272 555 91 44}}. Not alan hemşire: {{PHYSICIAN_NAME|Gül Karaca}}
+@@ n181 | outpatient
+HST. {{PATIENT_NAME|Seda Dursun}} {{AGE|35 y}} K. 4 gündür dizüri ve sık idrara çıkma. Ateş yok. Sidik tahlilinde lökosit pozitif. Sistit, nitrofurantoin 5 gün. Bol sıvı. Şikayet sürerse kültür. Dr. {{PHYSICIAN_NAME|Kemal Tunçer}}
+@@ n182 | discharge
+TABURCULUK
+Hasta adı: {{PATIENT_NAME|Berkay Yalın}}   Yaş: {{AGE|16}}   Prot No: {{ID_NUMBER|2026/45977}}
+Apandisit tanısıyla {{DATE|Eylül 2026}} içinde opere edilmişti; bugünkü yatış yara yeri apsesi nedeniyle. Drenaj ve antibiyotik, {{DATE|03.12.2026}} taburcu. Pansuman her gün yapılacak. Annesi {{PATIENT_NAME|Dilara Yalın}}, {{PHONE|0 (332) 555 61 03}}. Dr. {{PHYSICIAN_NAME|Fehmi Göçer}}
+@@ n183 | discharge
+Çocuk servisi epikriz. {{PATIENT_NAME|Nehir Kandemir}}, {{AGE|4 yaşında}}, lober pnömoni, 6 gün yattı. İntravenöz antibiyotik sonrası oral tedaviye geçildi. {{DATE|01.12.2026}} taburcu. Kontrol akciğer grafisi 4 hf sonra. Annesi {{PATIENT_NAME|İrem Kandemir}}'e anlatıldı. {{LOCATION|Nilüfer/Bursa}}. Dr. {{PHYSICIAN_NAME|Mine Bozdağ}}
+@@ n184 | discharge
+Yanık servisi taburcu. {{PATIENT_NAME|Hüsnü Sevinç}}, {{AGE|44 yaşında}}, kaynar sudan ikinci derece yanık %12, sol bacak ve kalça. Greftleme gerekmedi, 12 gün yattı. Pansuman günaşırı, kompresyon giysisi önerildi. İş: inşaat işçisi, 4 hf rapor. Taburcu {{DATE|17.11.2026}}. Op. Dr. {{PHYSICIAN_NAME|Kübra Demirkıran}}
+@@ n185 | discharge
+Epikriz. {{PATIENT_NAME|Zeki Konak}}, {{AGE|59 yaşında}}, sol inguinal herni onarımı (mesh) yapıldı. Aynı gün taburcu, {{DATE|23.11.2026}}. Ağır kaldırma 4 hf yasak. Ağrı kesici verildi. Eşi {{PATIENT_NAME|Nursel Konak}} ile {{PHONE|0212 555 33 49}}. Genel cerrahi, Dr. {{PHYSICIAN_NAME|Orhan Başkaya}}.
+@@ n186 | discharge
+FİZİK TEDAVİ VE REHABİLİTASYON TABURCU. {{PATIENT_NAME|Nazlı Uğur}}, {{AGE|68 yaşında}}, iskemik inme sonrası 4 hf yatarak rehabilitasyon aldı. Yürüme yardımcı ile 50 metre, günlük aktivitelerde yardım gerekiyor. Ev egzersiz programı verildi. {{DATE|30.11.2026}} taburcu. Oğlu {{PATIENT_NAME|Yasin Uğur}}, {{LOCATION|Karabük}}'te. Uzm. Dr. {{PHYSICIAN_NAME|Gamze Altınok}}
+@@ n187 | discharge
+KALP DAMAR CERRAHİSİ EPİKRİZİ
+{{INSTITUTION|İstanbul Üniversitesi-Cerrahpaşa Kardiyoloji Enstitüsü}}
+Hasta {{PATIENT_NAME|Lütfü Ekinci}}, {{AGE|62 yaşında}}, üç damar koroner arter hastalığı, CABG yapıldı ({{DATE|03.11.2026}}). Postoperatif 7. günde taburcu, sternum stabil. Kardiyak rehabilitasyon ve ilaçlar anlatıldı. Prof. Dr. {{PHYSICIAN_NAME|Murat Sönmez}}. İrtibat: {{PHONE|0 212 555 71 62}}.
+@@ n188 | discharge
+Nefroloji taburcu. {{PATIENT_NAME|Kader Işık}}, {{AGE|57 yaşında}}, kronik böbrek hastalığı evre 4, hipervolemi ile yatırıldı. Diüretik ve diyaliz hazırlığı için fistül planlandı. Potasyum kısıtlı diyet. Kontrol {{DATE|07.01.2027}}. {{LOCATION|Akşehir/Konya}}'den geliyor. Dr. {{PHYSICIAN_NAME|Burak Taşçı}}
+@@ n189 | discharge
+Doğum taburcu özeti. {{PATIENT_NAME|Merve Kuşçu}}, {{AGE|33 yaşında}}, ikiz gebelik, 36. haftada sezaryen. Bebekler 2480 ve 2310 gr, yenidoğan yoğun bakıma izlem için alındı. Anne {{DATE|09.12.2026}} taburcu. Eşi {{PATIENT_NAME|Kerem Kuşçu}}, {{PHONE|+90 505 555 88 37}}. Uzm. Dr. {{PHYSICIAN_NAME|Aysel Gökçe}}
+@@ n190 | discharge
+Taburcu önerileri (genel). İlaçlarınızı düzenli kullanınız. Yara yeri kuruyunca duş alabilirsiniz. Ateş, şiddetli ağrı veya kanama olursa acile başvurunuz. Kontrol randevunuz için poliklinikle iletişime geçiniz.
+@@ n191 | radiology
+TORAKS BT (İV KONTRASTSIZ)
+KLİNİK BİLGİ VE ÖN TANI: Öksürük, kilo kaybı. Sigara 30 paket-yıl.
+TEKNİK PROTOKOL: 1 mm kesit kalınlığında inceleme, kontrastsız.
+BULGULAR: Sağ üst lobda 3 cm spiküle kontürlü solid nodül. Mediastende 12 mm subkarinal lenf nodu. Plevral effüzyon yok. Amfizem. Hasta {{PATIENT_NAME|Ramazan Özgür}}, {{AGE|64 yaşında}}.
+SONUÇ: Malignite şüphesi, PET-BT önerilir. Dr. {{PHYSICIAN_NAME|Nilgün Aral}}.
+@@ n192 | radiology
+Üriner sistem USG. {{PATIENT_NAME|Seda Dursun}}. Mesane duvarı hafif kalın, rezidü yok. Böbrekler normal boyutta, hidronefroz ve taş yok. Rapor eden: {{PHYSICIAN_NAME|Cengiz Oral}}.
+@@ n193 | radiology
+Beyin MR (difüzyon dahil). {{PATIENT_NAME|Hamdi Çiftçi}}, {{AGE|64 yaşında}}. Sol MCA sulama alanında kortikal-subkortikal difüzyon kısıtlaması, ADC haritasında düşük sinyal. Kanama yok. Sol MCA M1 segmentinde sinyal kaybı kısmen düzelmiş. Cihaz: Philips Achieva 1.5T, Best, Hollanda. Rapor: Prof. Dr. {{PHYSICIAN_NAME|Berrin Arı}}.
+@@ n194 | radiology
+El direkt grafisi. Hasta {{PATIENT_NAME|Emine Yazgan}}. Metakarpofalangeal ve proksimal interfalangeal eklemlerde periartiküler osteopeni, bazı eklemlerde marjinal erozyon ve aralık daralması. Romatoid artrit ile uyumlu. Siemens Ysio cihazı, Erlangen üretimi.
+@@ n195 | radiology
+BT abdomen pelvis, oral ve IV kontrastlı. {{PATIENT_NAME|Adnan Güngör}} için. Mide antrumunda duvar kalınlaşması yok, duodenum bulbusta ülser nişi. Karaciğer, pankreas, dalak normal. Serbest sıvı izlenmedi. Dr. {{PHYSICIAN_NAME|Esin Çelik}}. Protokol {{ID_NUMBER|RAD-2026-355019}}.
+@@ n196 | radiology
+EKOKARDİYOGRAFİ. {{PATIENT_NAME|Saadet Korkut}}, {{AGE|77 yaşında}}. Sol ventrikül sistolik fonksiyonu azalmış, EF %35. Sol atriyum genişlemiş. Orta derece mitral yetmezlik. Perikardiyal efüzyon yok. Pulmoner arter basıncı 45 mmHg tahmin edildi. {{DATE|12.11.2026}}. Dr. {{PHYSICIAN_NAME|Kağan Altun}}
+@@ n197 | radiology
+Mamografi (tarama). Her iki memede yağlı glandüler doku. Kitle, yapısal bozulma veya şüpheli mikrokalsifikasyon yok. BI-RADS 1. Yıllık takip önerilir.
+@@ n198 | radiology
+Alt ekstremite venöz Doppler USG. {{PATIENT_NAME|Kenan Üstün}}. Sol popliteal ve femoral venlerde kompresyonla kollabe olmayan ekojen trombüs. Sağ taraf normal. Derin ven trombozu ile uyumlu. Rapor eden Dr. {{PHYSICIAN_NAME|Ayhan Tezel}}. {{DATE|2026-11-28}}.
+@@ n199 | radiology
+KALÇA MR. {{PATIENT_NAME|Hatice Gül}}, {{AGE|81 yaşında}}. Sağ femur boynunda subkapital kırık, kırık hattı çevresinde ödem. Sol kalçada hafif dejeneratif değişiklik. Pelvik kemiklerde başka kırık yok. {{INSTITUTION|Tekirdağ Namık Kemal Üniversitesi Hastanesi}} Ortopedi isteği.
+@@ n200 | radiology
+PA akciğer grafisi. {{PATIENT_NAME|Nehir Kandemir}}, {{AGE|4 yaşında}}. Sağ alt zonda konsolidasyon alanı, hava bronkogramı. Plevral sıvı yok. Kalp gölgesi normal. Tedavi sonrası kontrolde belirgin gerileme bekleniyor. Dr. {{PHYSICIAN_NAME|Selim Ağaoğlu}}.

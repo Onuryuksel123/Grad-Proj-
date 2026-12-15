@@ -1,0 +1,31 @@
+@@ n063 | discharge
+TABURCULUK
+Hasta {{PATIENT_NAME|Rabia Güneş}}, {{AGE|31 yaşında}}, sezaryen ile doğum yaptı ({{DATE|14.11.2026}}). Bebek sağlıklı, anne emzirmeye başladı. Taburcu {{DATE|17.11.2026}}. İkamet adresi: {{LOCATION|Cumhuriyet Mah. 4. Sok. No:9 Erbaa/Tokat}}. Eşi {{PATIENT_NAME|Burak Güneş}}, tel {{PHONE|0356 555 61 77}}. Bebek kontrolü için aile sağlığı merkezine başvurması söylendi. Lohusalık kontrolü 6 hf sonra.
+@@ n064 | discharge
+Epikriz: Hasta {{PATIENT_NAME|Selahattin Er}} ({{AGE|69 yaşında}}), koroner anjiyografi sonrası stent takıldı. Hasta {{LOCATION|Keşan/Edirne}}'dan {{INSTITUTION|Trakya Üniversitesi Hastanesi}}'ne sevk edilmişti. Taburcu edilirken ilaç listesi ve kontrol tarihi ({{DATE|21.12.2026}}) verildi. Hastanın telefonu {{PHONE|0284 555 02 90}}. Kardiyoloji sorumlusu Doç. Dr. {{PHYSICIAN_NAME|Pınar Gökmen}}.
+@@ n065 | discharge
+EPİKRİZ
+{{PATIENT_NAME|Aysel Demirtaş}} {{AGE|47 yaşında}}. Safra kesesi taşı nedeniyle laparoskopik kolesistektomi. Ameliyat {{DATE|05.11.2026}}. Sorunsuz iyileşti, ertesi gün taburcu. Hasta {{LOCATION|Sungurlu/Çorum}}'da yaşıyor, yaklaşık 3 saatlik yolculuk gerektiği için dikiş alımı yerel sağlık kuruluşunda yapılabilir. Op. Dr. {{PHYSICIAN_NAME|Kadir Yazıcı}}.
+@@ n066 | discharge
+Taburcu notu
+Hasta kronik böbrek yetmezliği, haftada 3 gün hemodiyaliz. Hemodiyaliz merkezi hastanın evine yakın olan {{INSTITUTION|Özel Erciş Diyaliz Merkezi}}. Hasta {{PATIENT_NAME|Talip Aslan}} ({{AGE|63 yaşında}}) {{LOCATION|Erciş/Van}} ikametli. Fistül sorunsuz. Hemoglobin 9.4. Nefroloji kontrolü bir ay sonra. Dr. {{PHYSICIAN_NAME|Arzu Yalçın}}.
+@@ n067 | radiology
+BT ABDOMEN RAPORU
+Hasta: {{PATIENT_NAME|Serkan Bulut}}   Protokol: {{ID_NUMBER|RAD-2026-204118}}
+İstem: {{INSTITUTION|Şanlıurfa Eğitim ve Araştırma Hastanesi}}, Genel Cerrahi
+Karaciğerde segment 6'da 18 mm hipodens lezyon izlendi. Dış merkezden getirilen önceki BT ({{DATE|02.09.2026}}) ile karşılaştırıldığında boyut değişmemiş. Dalak normal. Rapor eden: Dr. {{PHYSICIAN_NAME|Zehra Yıldız}}.
+@@ n068 | radiology
+Akciğer grafisi PA. Hasta {{PATIENT_NAME|Naciye Bozkurt}}, {{AGE|58 yaşında}}. Sağ alt zonda konsolidasyon alanı. Kardiyotorasik oran normal. Plevral effüzyon yok. Önceki grafi yok. Hasta {{LOCATION|Bayburt}}'tan gönderilmiş. Klinik korelasyon önerilir. {{DATE|12.11.2026}}.
+@@ n069 | radiology
+MR BEYİN KONTRASTLI
+İstem yapan: {{INSTITUTION|Sungurlu Devlet Hastanesi}} Nöroloji. Hasta {{AGE|34 yaşında}} kadın, {{PATIENT_NAME|Burcu Çınar}}. Periventriküler beyaz cevherde T2 hiperintens lezyonlar, multipl skleroz ile uyumlu olabilir. Gadolinyum tutulumu yok. Cihaz: Siemens Magnetom Avanto, Erlangen. Rapor: Prof. Dr. {{PHYSICIAN_NAME|Cengiz Arı}}.
+@@ n070 | radiology
+Tiroid ultrasonografisi: Sağ lobda 12 mm solid nodül, TI-RADS 3. Sol lob normal. Lenf nodu yok. Hasta {{PATIENT_NAME|Ömer Faruk Aksoy}}, {{AGE|41 yaşında}}, {{LOCATION|Tarsus/Mersin}}. Önceki USG {{DATE|Ekim 2025}}'te nodül yoktu. Takip USG 6 ay sonra.
+@@ n071 | radiology
+Direkt grafi, sol el bilek. Distal radiusta kırık hattı, minimal deplasman. Hasta {{AGE|9 yaşında}}, {{PATIENT_NAME|Yusuf Eren Kaya}}. Bahçede düşme. Annesi {{PATIENT_NAME|Gülay Kaya}} acil servise getirdi, tel {{PHONE|0212 555 83 30}}. Alçı uygulandı. Ortopedi kontrolü {{DATE|26.11.2026}}.
+@@ n072 | radiology
+Memografi ve meme USG. Bu yaş grubunda sık görülen fibroglandüler yapı. Kitle yok, mikrokalsifikasyon yok. BI-RADS 1. Hasta {{PATIENT_NAME|Leyla Sönmez}}, {{AGE|45 yaş}}. Japonya'dan bildirilen çalışmalara göre yoğun meme dokusunda ek USG değerlidir. Yıllık tarama önerilir. Dr. {{PHYSICIAN_NAME|Fatih Özdemir}}.
+@@ n073 | radiology
+Abdomen USG: karaciğer boyutu normal, grade 1 yağlanma. Safra kesesi normal. Böbrekler doğal. Pelvik bölgede serbest sıvı yok.
+@@ n074 | radiology
+Dış merkez filmleri hasta ile getirildi: {{LOCATION|Kars}}'ta çekilen toraks BT. Hasta {{PATIENT_NAME|Zafer Tuna}}, {{AGE|55 yaşında}}. Sol akciğer üst lobda 22 mm spiküle nodül. PET-BT önerildi. Konsültasyon: Doç. Dr. {{PHYSICIAN_NAME|Nilüfer Akgül}}, {{INSTITUTION|Atatürk Üniversitesi Araştırma Hastanesi}}.

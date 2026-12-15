@@ -1,0 +1,58 @@
+@@ n100 | outpatient
+POLİKLİNİK NOTU {{DATE|12 ARALIK 2026}}
+HASTA {{PATIENT_NAME|GÜLTEN AYDOĞAN}}, {{AGE|63 YAŞINDA}} KADIN. DİZ AĞRISI VE MERDİVEN ÇIKARKEN ZORLANMA. GONARTROZ DÜŞÜNÜLDÜ, DİZ GRAFİSİ İSTENDİ. TELEFON: {{PHONE|0 (212) 555 90 44}}. DR. {{PHYSICIAN_NAME|CEMİL ARDA}}
+@@ n101 | outpatient
+hasta {{PATIENT_NAME|yasemin cetin}} {{AGE|34 yasinda}}, {{LOCATION|istanbul}}'dan gelmis. 3 aydir bel agrisi, sol bacaga vuruyor. norolojik muayene normal. MR istendi. {{DATE|8 aralik 2026}} kontrol. dr. {{PHYSICIAN_NAME|kerem yalcin}}
+@@ n102 | outpatient
+KBB. {{PATIENT_NAME|Taner Özbek}}, {{AGE|47 yaşında}}, 2 haftadır burun tıkanıklığı ve horlama. Nazal endoskopide septum deviasyonu. Cerrahi öneri, ön değerlendirme {{DATE|14 Eki 2026}} tarihinde yapılmıştı. İletişim {{PHONE|532 555 17 80}}. Uzm. Dr. {{PHYSICIAN_NAME|Sibel Aktaş}}
+@@ n103 | outpatient
+Dermatoloji kontrol. {{PATIENT_NAME|Hilal Uçar}} {{AGE|19 yaşında}}, yüzde akne, 3 aydır topikal tedavi. Düzelme kısmi, oral tedavi planlandı, gebelik testi istendi. Annesi {{PATIENT_NAME|Fadime Uçar}} eşlik etti. Öğrenci, {{INSTITUTION|Bursa Uludağ Üniversitesi}} 2. sınıf.
+@@ n104 | outpatient
+Göz hastalıkları. Hasta {{PATIENT_NAME|Vedat Kaçar}}, {{AGE|58 yaşında}}, diyabetli. Bulanık görme 1 aydır. Fundus: nonproliferatif retinopati, makula ödemi. Göz içi enjeksiyon planlandı. Randevu {{DATE|2026-12-21}}. Dosya {{ID_NUMBER|GOZ-2026-5521}}.
+@@ n105 | outpatient
+Psikiyatri poliklinik. Hasta {{PATIENT_NAME|Songül Işık}}, {{AGE|26 yaşında}}, öğretmen. Son 2 aydır uykusuzluk, isteksizlik. Sertralin başlandı, 2 hf sonra kontrol. Eşi {{PATIENT_NAME|Ufuk Işık}}, tel {{PHONE|0312 555 08 63}}. Dr. {{PHYSICIAN_NAME|Mert Kaya}}.
+@@ n106 | outpatient
+Gebe izlem. {{PATIENT_NAME|Burcu Ateş}}, {{AGE|28 yaşında}}, G2P1, 24. gebelik haftasında. 50 gr yüklemede glukoz 148 mg/dL, 100 gr OGTT planlandı. Son adet {{DATE|11.06.2026}}. Adres: {{LOCATION|Zeytinburnu/İstanbul}}. Ebe: {{PHYSICIAN_NAME|Fatma Güleç}}.
+@@ n107 | outpatient
+Kardiyoloji kontrol. {{PATIENT_NAME|Recep Tatlı}}, doğum tarihi {{DATE|03/07/1952}}. Hipertansiyon, AF. INR 2.8 ile warfarin dozu sürdürüldü. 4 hf sonra INR kontrolü. Kızı {{PATIENT_NAME|Aylin Tatlı}} ilaçları takip ediyor. Dr. {{PHYSICIAN_NAME|Nihat Soylu}}
+@@ n108 | discharge
+TABURCULUK ÖZETİ
+{{INSTITUTION|Sivas Cumhuriyet Üniversitesi Hastanesi}}
+Hasta {{PATIENT_NAME|Kadriye Uysal}} ({{AGE|79 yaşında}}), pnömoni ile {{DATE|10.11.2026}} tarihinde yatırıldı. Ampisilin-sulbaktam 8 gün verildi, oksijen ihtiyacı kalmadı. {{DATE|18.11.2026}} tarihinde taburcu. Evde yalnız yaşıyor, kızı {{PATIENT_NAME|Güler Uysal}} ({{LOCATION|Ankara}}) yanına alacak. Tel {{PHONE|0346 555 19 33}}. Dahiliye, Dr. {{PHYSICIAN_NAME|Bülent Karadeniz}}.
+@@ n109 | discharge
+Taburcu. {{PATIENT_NAME|Selçuk Aras}} {{AGE|55 yaşında}}. Akut pulmoner emboli tanısıyla 5 gün yattı, apiksaban başlandı. Uzun yolculuk öyküsü var. Taburcu sonrası 3 ay antikoagülan, kontrol {{DATE|19 Ocak 2027}}. Hastanın telefonu {{PHONE|(0532) 555 41 27}}. Göğüs hastalıkları: Dr. {{PHYSICIAN_NAME|İlknur Özbay}}
+@@ n110 | discharge
+ÇOCUK ENDOKRİN TABURCU NOTU
+{{PATIENT_NAME|Ayşe Nur Dinç}}, {{AGE|12 yaşında}}. Yeni tanı tip 1 diyabet, ketoasidoz ile yatırıldı, tedavi sonrası düzeldi. İnsülin uygulama ve kan şekeri takibi eğitimi hem hastaya hem babası {{PATIENT_NAME|Hüseyin Dinç}}'e verildi. {{LOCATION|Ereğli/Konya}}'da yaşıyorlar. Kontrol {{DATE|28.12.2026}}. Dr. {{PHYSICIAN_NAME|Neslihan Dağ}}
+@@ n111 | discharge
+Nöroloji epikrizi. {{PATIENT_NAME|Nazım Taş}} ({{AGE|66 yaşında}}) perkütan koroner girişimden sonraki ikinci günde ani konuşma bozukluğu ve sağ kolda güçsüzlük ile görüldü. Difüzyon MR'da sol MCA alanında akut infarkt. Yatışının 7. gününde taburcu ({{DATE|16.11.2026}}). Antiagregan tedavi sürecek, fizik tedavi önerildi. Eşi {{PATIENT_NAME|Remziye Taş}}, {{PHONE|0258 555 62 70}}. Uzm. Dr. {{PHYSICIAN_NAME|Orhan Çakır}}.
+@@ n112 | discharge
+Epikriz. {{PATIENT_NAME|Fulya Uzun}}, {{AGE|44 yaşında}}. Safra taşına bağlı akut pankreatit nedeniyle yatırıldı, amilaz ve lipaz üç günde geriledi. ERCP gerekmedi. Yağsız diyet önerildi, kolesistektomi için {{DATE|Şubat 2027}} randevusu verildi. Genel cerrahi: Op. Dr. {{PHYSICIAN_NAME|Zafer Kılınç}}. Dosya {{ID_NUMBER|2026/10-7731}}.
+@@ n113 | discharge
+DOĞUM SONRASI TABURCULUK
+{{PATIENT_NAME|Esra Güney}}, {{AGE|25 yaşında}}. Normal vajinal doğum {{DATE|22.11.2026}}. Bebek sağlıklı, anne emziriyor. Epizyotomi yeri temiz. Taburcu {{DATE|24.11.2026}}. Bebek kontrolü 3 gün sonra aile sağlığı merkezinde. Eşi {{PATIENT_NAME|Tolga Güney}}, {{PHONE|+90 544 555 91 06}}. Adres: {{LOCATION|Karaköprü/Şanlıurfa}}.
+@@ n114 | discharge
+Ortopedi taburcu: {{PATIENT_NAME|Yiğit Alp Sezer}}, {{AGE|8 yaşında}}. Düşme sonrası sol suprakondiler humerus kırığı, kapalı redüksiyon ve K-teli ile tespit. Postoperatif ertesi gün taburcu. Kollukla 3 hf. Anne {{PATIENT_NAME|Berna Sezer}} yara bakımı konusunda bilgilendirildi. {{DATE|07.12.2026}} kontrol. Op. Dr. {{PHYSICIAN_NAME|Ali Rıza Yurdakul}}
+@@ n115 | discharge
+Üroloji epikriz. Hasta {{PATIENT_NAME|Cengiz Tunç}}, {{AGE|48 yaşında}}, sağ renal kolik ve 9 mm üreter taşı ile geldi. ESWL uygulandı, taş parçalandı. Sıvı tüketimi artırılacak. 2 hf sonra direkt grafi. {{LOCATION|Bergama/İzmir}}'da oturuyor. Prot: {{ID_NUMBER|PRT-2026-088214}}. Doç. Dr. {{PHYSICIAN_NAME|Yelda Ozan}}
+@@ n116 | discharge
+TABURCU ÖZETİ
+HASTA: {{PATIENT_NAME|ŞÜKRÜ ÖZTÜRK}}, {{AGE|74 YAŞINDA}}. KOAH ALEVLENMESİ NEDENİYLE {{DATE|01.12.2026}} TARİHİNDE YATIRILDI. NEBÜLİZATÖR VE KORTİKOSTEROİD VERİLDİ. {{DATE|08.12.2026}} TARİHİNDE TABURCU. SİGARA BIRAKMA POLİKLİNİĞİNE YÖNLENDİRİLDİ. KIZI {{PATIENT_NAME|PINAR ÖZTÜRK}}, TEL {{PHONE|0442 555 70 18}}. DR. {{PHYSICIAN_NAME|GÖKÇE ARSLAN}}
+@@ n117 | radiology
+PARANAZAL SİNÜS BT
+Klinik: 3 aydır burun tıkanıklığı. Hasta {{PATIENT_NAME|Taner Özbek}}.
+Nazal septum sola deviye, sağ konkada bülloz değişiklik. Maksiller sinüslerde mukozal kalınlaşma. Ostiomeatal kompleks açık. Sonuç: septum deviasyonu, kronik sinüzit bulguları. Rapor eden: Dr. {{PHYSICIAN_NAME|Ruhi Sever}}.
+@@ n118 | radiology
+Lomber MR. {{PATIENT_NAME|Yasemin Çetin}}, {{AGE|34 yaşında}}. L4-5 seviyesinde sol paramedian disk protrüzyonu, sol L5 kökünde bası. Diğer seviyelerde disk dehidratasyonu. Spinal kanal çapı normal. {{DATE|09.12.2026}}.
+@@ n119 | radiology
+DİZ DİREKT GRAFİ (AP, lateral). {{PATIENT_NAME|Gülten Aydoğan}}, {{AGE|63 yaşında}}. Medial eklem aralığında daralma, osteofitler, subkondral skleroz. Kellgren-Lawrence evre 3. Patellofemoral eklemde hafif dejenerasyon. Kırık hattı yok.
+@@ n120 | radiology
+Karotis Doppler USG. {{PATIENT_NAME|Nazım Taş}}. Sol ICA başlangıcında 60% darlık yapan kalsifik plak, akım hızı 180 cm/sn. Sağ karotis sistemi normal. Vertebral arterlerde antegrad akım. Klinik ile birlikte değerlendirilmelidir. Rapor: Dr. {{PHYSICIAN_NAME|Tuna Yılmaz}}.
+@@ n121 | radiology
+TORAKS BT. İstek: {{INSTITUTION|Ankara Bilkent Şehir Hastanesi}} göğüs hastalıkları. {{PATIENT_NAME|Selçuk Aras}} {{AGE|55 yaşında}}. Sağ alt lob segmental arterde dolum defekti, sağ ventrikül/sol ventrikül oranı 0.9. Plevral sıvı yok. Pulmoner emboli ile uyumlu. Akciğer parankiminde aktif infiltrasyon yok. Protokol {{ID_NUMBER|RAD-2026-322871}}.
+@@ n122 | radiology
+Obstetrik USG. {{PATIENT_NAME|Burcu Ateş}}. Tek canlı gebelik, baş geliş. Biyometri 24 hafta ile uyumlu. Plasenta fundus önde, amniyon sıvısı normal. Fetal kalp atımı 148/dk. Önceki ölçümlerle karşılaştırıldığında büyüme uygun. Rapor eden: Uzm. Dr. {{PHYSICIAN_NAME|Aslı Dündar}}.
+@@ n123 | radiology
+Sol diz MR. Klinik: spor yaralanması. Hasta {{AGE|22 yaşında}}, {{PATIENT_NAME|Berkay Odabaş}}. Ön çapraz bağda tam kat kopma, medial menisküs arka boynuzda horizontal yırtık. Kemik iliği ödemi lateral tibial platoda. Eklemde az miktarda sıvı. Radyolog: Doç. Dr. {{PHYSICIAN_NAME|Funda Yaman}}.
+@@ n124 | radiology
+Tiroid ve boyun USG. Sağ lobda 8 mm hipoekoik nodül, TI-RADS 4, ince iğne aspirasyonu önerilir. Sol lob normal. Boyunda patolojik lenf nodu yok. Hasta {{PATIENT_NAME|Çiğdem Aydemir}}, {{AGE|50 yaşında}}, {{LOCATION|Tarsus/Mersin}}. {{DATE|11.12.2026}}.

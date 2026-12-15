@@ -1,0 +1,52 @@
+@@ n125 | outpatient
+Yenidoğan polikliniği. Bebek {{PATIENT_NAME|Aygün}}, {{AGE|6 günlük}}, sarılık nedeniyle getirildi. Bilirubin 14.2, emziriyor, idrar ve gaitası normal. Fototerapi gerekmedi, 48 saat sonra bilirubin kontrolü. Annesi {{PATIENT_NAME|Derya Aygün}}, tel {{PHONE|0533 555 28 91}}. Dr. {{PHYSICIAN_NAME|Mehtap Güven}}
+@@ n126 | outpatient
+Çocuk polikliniği {{DATE|30.11.2026}}. {{PATIENT_NAME|Alya Sönmez}} {{AGE|18 aylık}}, 2 gündür ateş 39, iştahsızlık. Kulak muayenesinde sağ timpan hiperemik. Akut otit, amoksisilin 7 gün. Ateş devam ederse 48 saat sonra tekrar. Babası {{PATIENT_NAME|Barış Sönmez}}. Dr. {{PHYSICIAN_NAME|Nilay Başar}}
+@@ n127 | outpatient
+Çocuk alerji/göğüs. {{PATIENT_NAME|Mert Efe Tuna}}, {{AGE|9 yaşında}}, gece öksürüğü ve egzersizle hışıltı, astım öyküsü. Spirometri bronkodilatör sonrası düzelme. İnhaler tedaviye devam. Okul: {{INSTITUTION|Namık Kemal İlkokulu}}, beden eğitimi için rapor verildi. Kontrol 3 ay sonra. Dr. {{PHYSICIAN_NAME|Cüneyt Aydın}}
+@@ n128 | outpatient
+Acil. {{AGE|2 yaşında}} {{PATIENT_NAME|Zeynep Ada Polat}}, ateşle birlikte 2 dakikalık jeneralize nöbet geçirmiş, ilk kez. Gelişte bilinç açık, ense sertliği yok. Basit febril konvülsiyon düşünüldü, ateş düşürücü verildi. Annesi {{PATIENT_NAME|Sevda Polat}}, {{PHONE|0 541 555 33 09}}. {{LOCATION|Mudurnu/Bolu}}'dan geldi. Dr. {{PHYSICIAN_NAME|Yavuz Ata}}
+@@ n129 | outpatient
+Ortopedi acil. {{PATIENT_NAME|Emirhan Kocabaş}}, {{AGE|17 yaşında}}, basketbol maçında sağ ayak bileğini çevirdi. Lateral malleolde şişlik ve ekimoz, Ottawa kriterleri pozitif, grafi istendi. Grafide kırık yok, ayak bileği ligaman yaralanması, atel ve 10 gün istirahat. Dr. {{PHYSICIAN_NAME|Selim Çolak}}
+@@ n130 | outpatient
+Yanık ünitesi. {{PATIENT_NAME|Doruk Yazıcı}}, {{AGE|3 yaşında}}, sıcak çay döküldü, sol göğüs ve kolda ikinci derece yüzeyel yanık, %6 vücut yüzeyi. Soğuk su ile müdahale edilmiş. Pansuman, ağrı kesici, 48 saat sonra kontrol. Annesi {{PATIENT_NAME|Gamze Yazıcı}} bakım eğitimi aldı. {{INSTITUTION|Ankara Üniversitesi İbn-i Sina Hastanesi}}.
+@@ n131 | outpatient
+hasta {{PATIENT_NAME|Mahir Okur}} {{AGE|41 y}} E, köpek ısırığı sağ bacak, dün akşam. yara temizlendi, tetanoz aşısı yapıldı, kuduz profilaksisi için {{INSTITUTION|Kırşehir Eğitim ve Araştırma Hastanesi}} enfeksiyon hastalıkları. aşı takvimi verildi. kontrol {{DATE|3.12.2026}}.
+@@ n132 | outpatient
+Telefon görüşmesi notu. Hasta laboratuvar sonuçlarını sordu. Sonuçlar normal sınırlarda, ek işlem gerekmiyor. Kontrol randevusu 6 ay sonra. İlaç dozu değişmedi.
+@@ n133 | discharge
+YENİDOĞAN TABURCU ÖZETİ
+Bebek {{PATIENT_NAME|Yücel}}, {{AGE|4 günlük}}, hiperbilirubinemi nedeniyle fototerapi aldı, bilirubin 17.8'den 11.2'ye geriledi. Taburcu {{DATE|11.11.2026}}. Anne {{PATIENT_NAME|Sultan Yücel}}, emzirme eğitimi verildi. 3 gün sonra aile sağlığı merkezinde kontrol. {{INSTITUTION|Bursa Şehir Hastanesi}}, Dr. {{PHYSICIAN_NAME|Gönül Akın}}.
+@@ n134 | discharge
+Çocuk servisi taburcu. {{PATIENT_NAME|Ece Naz Bulut}}, {{AGE|5 aylık}}, bronşiolit ile 4 gün yattı. Oksijen ve nebül tedavisi sonrası ev ortamında stabil. Ailesi sigara dumanından korunma konusunda bilgilendirildi. Anne {{PATIENT_NAME|Hande Bulut}}, {{PHONE|0224 555 63 17}}. {{DATE|19.11.2026}} taburcu. Dr. {{PHYSICIAN_NAME|Kaan Sezgin}}
+@@ n135 | discharge
+Epikriz. {{PATIENT_NAME|Ömer Asaf Ünal}}, {{AGE|6 yaşında}}, sağ inguinal herni nedeniyle herniyorafi yapıldı ({{DATE|02.12.2026}}). Aynı gün taburcu. 1 hf ağır egzersiz yok, yıkanma 2 gün sonra. Aile {{LOCATION|Bayrampaşa/İstanbul}}'da yaşıyor. Op. Dr. {{PHYSICIAN_NAME|Neşe Sarıkaya}}.
+@@ n136 | discharge
+Taburcu özeti. {{PATIENT_NAME|Ruhsar Demirbaş}} ({{AGE|34 yaşında}}), laparoskopik apendektomi {{DATE|15.11.2026}}, patoloji akut apandisit. Ağızdan beslenme ertesi gün başladı, {{DATE|16.11.2026}} taburcu. Dikiş alımı 10 gün sonra. Kocası {{PATIENT_NAME|Mesut Demirbaş}} tel {{PHONE|0 (258) 555 04 92}}. Genel cerrahi: Op. Dr. {{PHYSICIAN_NAME|Haluk Erdem}}.
+@@ n137 | discharge
+TİROİDEKTOMİ EPİKRİZİ
+Hasta: {{PATIENT_NAME|Leyla Çakmak}}, {{AGE|46 yaşında}}. Multinodüler guatr nedeniyle total tiroidektomi ({{DATE|23.11.2026}}). Postoperatif kalsiyum normal, ses kısıklığı yok. Levotiroksin başlandı. Patoloji sonucu 10 gün sonra. Prot: {{ID_NUMBER|2026/45812}}. {{INSTITUTION|Eskişehir Osmangazi Üniversitesi Hastanesi}}, Prof. Dr. {{PHYSICIAN_NAME|Mukaddes Yıldız}}.
+@@ n138 | discharge
+Meme cerrahisi taburcu. {{PATIENT_NAME|Hacer Akdoğan}}, {{AGE|58 yaşında}}, meme kanseri nedeniyle sağ modifiye radikal mastektomi yapıldı. Dren 5. günde çekildi, {{DATE|20.11.2026}} taburcu. Onkoloji konseyine sunulacak. Kızı {{PATIENT_NAME|Selin Akdoğan}} ile {{PHONE|0262 555 77 12}} numarasından iletişim. Dr. {{PHYSICIAN_NAME|Mine Taşdemir}}.
+@@ n139 | discharge
+Ortopedi epikriz: {{PATIENT_NAME|Hatice Gül}} {{AGE|81 yaşında}}. Düşme sonrası sağ femur boyun kırığı, hemiartroplasti yapıldı. İkinci günde mobilize. Yatış {{DATE|01.12.2026}}, taburcu {{DATE|09.12.2026}}. Evde fizik tedavi, tromboz profilaksisi 4 hf. {{LOCATION|Çorlu/Tekirdağ}}. Oğlu {{PATIENT_NAME|Burhan Gül}}, {{PHONE|0282 555 33 21}}.
+@@ n140 | discharge
+Göz günübirlik taburcu. {{PATIENT_NAME|Şaban Karakuş}}, {{AGE|72 yaşında}}, sol katarakt ameliyatı yapıldı. Göz damlası 4 hf. Ağır kaldırmama, gözü ovmama önerildi. Ertesi gün kontrol {{DATE|11.12.2026}}. Dr. {{PHYSICIAN_NAME|Pelin Ertem}}.
+@@ n141 | radiology
+PA AKCİĞER GRAFİSİ. {{PATIENT_NAME|Ece Naz Bulut}}, {{AGE|5 aylık}}. Bilateral peribronşiyal kalınlaşma, perihiler infiltrasyon ve hiperaerasyon. Konsolidasyon yok. Bronşiolit ile uyumlu. Rapor: Dr. {{PHYSICIAN_NAME|Oya Selçuk}}.
+@@ n142 | radiology
+Kalça USG (infant). Bebek {{PATIENT_NAME|Karataş}}, {{AGE|6 haftalık}} kız. Sağ kalçada alfa açısı 62°, sol kalçada 48°. Sol kalça Graf tip IIb, ileri takip ve ortopedi konsültasyonu önerilir. Femur başı çıkığı yok. Annesi {{PATIENT_NAME|Burcu Karataş}}.
+@@ n143 | radiology
+ABDOMEN USG. Klinik: kusma, {{AGE|5 haftalık}} erkek bebek. Pilor kas kalınlığı 4.5 mm, kanal uzunluğu 19 mm. Hipertrofik pilor stenozu ile uyumlu. Mide distansiyonu ve peristaltizm izlendi. Hasta Bebek {{PATIENT_NAME|Duran}}. Rapor eden Uzm. Dr. {{PHYSICIAN_NAME|Lale Önal}}.
+@@ n144 | radiology
+Sağ ayak bileği AP, mortise, lateral grafi. {{PATIENT_NAME|Emirhan Kocabaş}}, {{AGE|17 yaşında}}. Kemik yapılarda kırık hattı veya deplasman izlenmedi. Lateral malleol komşuluğunda yumuşak doku ödemi. Mortise aralığı simetrik. Ligaman yaralanması açısından klinik korelasyon. {{DATE|27.11.2026}}.
+@@ n145 | radiology
+KRANİAL BT (TRAVMA). Hasta {{PATIENT_NAME|Selahattin Doğru}}, {{AGE|36 yaşında}}, motosiklet kazası. Sağ frontal bölgede küçük kontüzyon odağı, subaraknoid kanama yok. Kafatası kemiklerinde çökme kırığı yok. Midline şift yok. Servikal vertebra düzeni korunmuş. Protokol: {{ID_NUMBER|RAD-2026-340905}}.
+@@ n146 | radiology
+Memografi. Hasta {{PATIENT_NAME|Hacer Akdoğan}}. Sağ memede 2.4 cm spiküle kitle, aksiller lenf nodu şüpheli. BI-RADS 5. Sol memede özellik yok. Tru-cut biyopsi önerilir. Rapor eden: Doç. Dr. {{PHYSICIAN_NAME|Tülay Koç}}. Önceki memografi {{DATE|Mart 2025}}.
+@@ n147 | radiology
+BT abdomen. {{PATIENT_NAME|Fulya Uzun}}. Pankreas boyutları artmış, çevresinde yağ planlarında bulanıklık, peripankreatik sıvı izlendi. Nekroz yok. Safra kesesinde taşlar mevcut, koledok 6 mm. Modifiye BT şiddet indeksi 2. Dr. {{PHYSICIAN_NAME|Kıvanç Sayar}}.
+@@ n148 | radiology
+SKROTAL USG. {{AGE|13 yaşında}} {{PATIENT_NAME|Toprak Sezer}}. Ani başlayan sol testis ağrısı. Sol testiste ekojenite azalmış, renkli Doppler'de akım yok, spermatik kordda burgu görünümü. Testis torsiyonu ile uyumlu, acil cerrahi değerlendirme. Sağ testis doğal.
+@@ n149 | radiology
+Servikal MR. {{PATIENT_NAME|Handan Eser}}, {{AGE|49 yaşında}}. C5-6 ve C6-7 seviyelerinde posterior osteofit ve disk protrüzyonu, spinal kanalda hafif daralma, kord sinyali normal. {{LOCATION|Kırklareli}}'nde çekilen önceki MR ile karşılaştırıldı, belirgin değişiklik yok. Rapor: Prof. Dr. {{PHYSICIAN_NAME|Vahit Özkan}}.

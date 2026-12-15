@@ -1,0 +1,65 @@
+@@ n075 | outpatient
+Dahiliye poliklinik {{DATE|02.12.2026}}. {{PATIENT_NAME|Sevgi Karahan}}, {{AGE|Kırk bir yaşında}} kadın hasta, bir haftadır her iki baldırda ağrı ve koyu renkli idrar yakınmasıyla başvurdu. Hiperlipidemi nedeniyle atorvastatin 20 mg, ayrıca ketiapin ve alprazolam kullanıyor. Kas gücü tam. CK 18400, kreatinin 1.1. Statin kesildi, hidrasyon başlandı, yatış önerildi. {{LOCATION|Karşıyaka/İzmir}}'dan geldi, kızı {{PATIENT_NAME|Ceren}} eşlik etti. Dr. {{PHYSICIAN_NAME|Alper Sönmez}}.
+@@ n076 | outpatient
+ACİL SERVİS NOTU {{DATE|19.11.2026}} 21:40
+{{PATIENT_NAME|Rıza Korkmaz}} {{AGE|68 yaşında}} E. Cami çıkışında baş dönmesi ve kısa süreli bayılma. TA 126/68, nabız 86, SpO2 %97, KŞ 98. Karın ağrısı yok. Kontrolde sedyeden kalkınca tekrar baş dönmesi, TA 70/40. Sorgulamada düşerken sol yanını kaldırıma çarptığını söyledi. Batın BT'de dalak laserasyonu, genel cerrahi çağrıldı. Yakını {{PATIENT_NAME|Cevdet Korkmaz}} {{PHONE|0532 555 66 14}}. Dr. {{PHYSICIAN_NAME|Esra Gündoğdu}}
+@@ n077 | outpatient
+Endokrinoloji. {{PATIENT_NAME|Kübra Arslan}}, {{AGE|34 yaşında}}. Yorgunluk, kilo kaybı, ağız çevresinde ve avuç içinde koyulaşma. Tansiyon 90/60, Na 128, K 5.6. Kortizol düşük, ACTH yüksek. Primer adrenal yetmezlik düşünüldü, hidrokortizon başlandı. Kontrol {{DATE|16.12.2026}}. Prof. Dr. {{PHYSICIAN_NAME|Hakan Öncel}}.
+@@ n078 | outpatient
+Çocuk acil. {{PATIENT_NAME|Efe Can Yurt}} {{AGE|7 yaşında}}. 5 gündür sağ kulak akıntısı, son 2 gündür şiddetli baş ağrısı ve kusma. Ateş 38.6. Kulakta perforasyon, ense sertliği şüpheli. Kranial BT istendi, enfeksiyon hastalıkları konsültasyonu. Annesi {{PATIENT_NAME|Melek Yurt}}, tel: {{PHONE|0 505 555 90 21}}. Muayene: Dr. {{PHYSICIAN_NAME|Tuğba Aksoy}}
+@@ n079 | outpatient
+ACİL. {{PATIENT_NAME|Mirza Demirci}}, {{AGE|2 yaşında}} erkek. Bir gündür penis ucunda kızarıklık, ağlama, idrar yaparken huzursuzluk. Glans çevresinde ince saç teli sıkışması ve ödem. Tel kesilerek çıkarıldı, perfüzyon normal. Pansuman yapıldı, 3 gün sonra kontrol. Annesi {{PATIENT_NAME|Hatice Demirci}}'ya bakım eğitimi verildi. {{INSTITUTION|Konya Şehir Hastanesi}} Çocuk Cerrahisi, Op. Dr. {{PHYSICIAN_NAME|Yaşar Çağlar}}
+@@ n080 | outpatient
+Çocuk acil servisi. {{PATIENT_NAME|Ela Su Bilgin}} ({{AGE|3 yaşında}}) fıstık yerken öksürük nöbeti geçirmiş, 2 gündür hışıltısı var. Sağda solunum sesleri azalmış. Akciğer grafisinde sağda hava hapsi. Bronkoskopi için çocuk göğüs cerrahisine yönlendirildi. Aile {{LOCATION|Antalya}}'da tatilde, ikametleri {{LOCATION|Kırıkkale}}. Babası {{PATIENT_NAME|Selim Bilgin}}, {{PHONE|0318 555 14 02}}.
+@@ n081 | outpatient
+Toksikoloji değerlendirmesi. {{PATIENT_NAME|Burak Ersin}}, {{AGE|29 yaşındaki}} erkek. 5 gündür internetten aldığı zayıflama hapını (DNP) kullanıyor, bugün iki tablet aldıktan 6 saat sonra ateş 40.2, terleme ve çarpıntı ile geldi. Aktif soğutma ve sıvı başlandı, yoğun bakıma alındı. Kardeşi {{PATIENT_NAME|Emre Ersin}} bilgilendirildi, {{PHONE|+90 533 555 20 71}}. Dr. {{PHYSICIAN_NAME|Mine Kaplan}}
+@@ n082 | outpatient
+Acil cerrahi. {{PATIENT_NAME|Oğuz Haktan}}, {{AGE|14 yaşında}}. 3 gündür karın ağrısı, gaz gayta çıkaramıyor. Karında distansiyon. Direkt grafide kahve çekirdeği görünümü. Sigmoid volvulus düşünüldü, rektal tüple dekompresyon yapıldı. {{LOCATION|Bafra/Samsun}}'dan sevk geldi. Babası {{PATIENT_NAME|Kemal Haktan}} onam verdi. Dr. {{PHYSICIAN_NAME|Doğan Ertürk}}
+@@ n083 | outpatient
+Kontrol muayenesi. Hasta şikayetsiz. Yara yeri temiz, dikişler alındı. Kan basıncı 120/80. Aktivite kısıtlaması yok. 6 ay sonra rutin kontrol önerildi.
+@@ n084 | discharge
+TABURCULUK ÖZETİ
+Hasta adı: {{PATIENT_NAME|Naime Taşkın}}   Doğum tarihi: {{DATE|14.06.1985}}   TC: {{ID_NUMBER|28374651920}}
+Yatış: {{DATE|02.12.2026}}   Taburcu: {{DATE|07.12.2026}}
+Tanı: statin ilişkili rabdomiyoliz. Uygulanan tedavi: izotonik sıvı ve bikarbonat. CK 18400 değerinden 640'a geriledi. Taburcu önerisi: statin kullanılmayacak, bol sıvı alınacak. Kontrol {{DATE|21.12.2026}}. İletişim: {{PHONE|0232 555 31 08}}.
+@@ n085 | discharge
+EPİKRİZ
+{{INSTITUTION|Kayseri Şehir Eğitim ve Araştırma Hastanesi}}
+{{PATIENT_NAME|Cevat Soylu}} ({{AGE|71 yaşında}}) senkop ile başvurdu, batın BT'de dalak laserasyonu ve karın içi sıvı saptandı. Splenektomi yapıldı ({{DATE|20.11.2026}}). Postoperatif seyir sorunsuz, {{DATE|27.11.2026}} tarihinde taburcu edildi. Aşılar (pnömokok, menenjokok) için kontrol önerildi. Genel Cerrahi, Op. Dr. {{PHYSICIAN_NAME|Fikret Aydemir}}.
+@@ n086 | discharge
+Taburcu notu: {{PATIENT_NAME|Hasan Çınar}}, {{AGE|14 yaşında}}. Sigmoid volvulus nedeniyle {{DATE|03.11.2026}} tarihinde yatırıldı, endoskopik detorsiyon yapıldı. Elektif sigmoid rezeksiyon planlandı. Kabızlık için lif ve sıvı önerileri verildi. Annesi {{PATIENT_NAME|Nurten Çınar}} ile görüşüldü, tel {{PHONE|0362 555 74 19}}. Kontrol: Dr. {{PHYSICIAN_NAME|Doğan Ertürk}}.
+@@ n087 | discharge
+EPİKRİZ ÖZETİ
+{{PATIENT_NAME|Zeynep Naz Kurt}}, {{AGE|9 yaşında}} kız. Akut karın ağrısı ve safralı kusma ile yatırıldı. Görüntülemede sol paraduodenal herni saptandı, laparotomi ile herni onarıldı. Dördüncü günde beslenmeye geçildi, {{DATE|12.11.2026}} tarihinde taburcu. {{LOCATION|Keşan/Edirne}} ikametli, yara kontrolü yakın sağlık merkezinde yapılabilir. Op. Dr. {{PHYSICIAN_NAME|Selin Avcı}}, {{INSTITUTION|Trakya Üniversitesi Hastanesi}} Çocuk Cerrahisi.
+@@ n088 | discharge
+Taburcu özeti. {{AGE|Altı yaşında}} kız hasta {{PATIENT_NAME|Defne Ak}} iki yıldır süren karın ağrısı, kusma ve ishal ile yatırıldı. MR enterografide jejunokolik fistül şüphesi, laparotomide birden fazla mıknatıs bulundu ve çıkarıldı. Ailesi bilgilendirildi, mıknatıslı oyuncaklar konusunda uyarıldı. Taburcu {{DATE|30.10.2026}}. Annesi {{PATIENT_NAME|Esin Ak}}, {{PHONE|0212 555 48 11}}. Dr. {{PHYSICIAN_NAME|Barış Taner}}.
+@@ n089 | discharge
+EPİKRİZ
+Hasta: {{PATIENT_NAME|Metin Yavuz}}, {{AGE|52 yaşında}}. Sağ yan ağrısı ve ateş ile piyelonefrit ön tanısıyla başvurdu; BT'de retroperitoneal yerleşimli perfore apandisit saptandı. Apendektomi ve drenaj yapıldı. {{DATE|05.11.2026}} - {{DATE|13.11.2026}} tarihleri arasında yattı. Antibiyotik 7 gün sürdürülecek. Prot: {{ID_NUMBER|2026/G-30412}}. Op. Dr. {{PHYSICIAN_NAME|Gökhan Uyar}}.
+@@ n090 | discharge
+TABURCULUK
+Hasta {{PATIENT_NAME|Deniz Eroğlu}} ({{AGE|11 yaşında}}), akut otit sonrası beyin apsesi tanısıyla yatırıldı. Nöroşirürji drenaj yaptı, 6 hafta intravenöz antibiyotik verildi. {{DATE|14.10.2026}} tarihinde taburcu edildi. Evde oral tedavi devam edecek. Kontrol MR 4 hf sonra. Ailesi {{LOCATION|Tokat}}'ta yaşıyor, annesi {{PATIENT_NAME|Sema Eroğlu}} ile {{PHONE|0356 555 22 40}} üzerinden görüşülebilir. Dr. {{PHYSICIAN_NAME|Murat Bilgiç}}.
+@@ n091 | discharge
+Yoğun bakım taburcu özeti. {{PATIENT_NAME|Burak Ersin}}, {{AGE|29 yaşında}}. DNP zehirlenmesi, hipertermi ve rabdomiyoliz nedeniyle 5 gün yoğun bakımda izlendi. Böbrek fonksiyonları normale döndü. Yeniden zayıflama ürünü kullanmaması söylendi. Psikiyatri görüşmesi planlandı. Taburcu {{DATE|08.12.2026}}. Dr. {{PHYSICIAN_NAME|Mine Kaplan}}.
+@@ n092 | radiology
+BT ABDOMEN (İV KONTRASTLI)
+Hasta: {{PATIENT_NAME|Rıza Korkmaz}}   Protokol: {{ID_NUMBER|RAD-2026-301552}}
+KLİNİK BİLGİ VE ÖN TANI: Senkop sonrası hipotansiyon, künt travma öyküsü.
+BULGULAR: Dalakta üst polde 4 cm'lik laserasyon ve çevresinde hiperdens sıvı izlendi. Karaciğer ve böbrekler normal. Serbest sıvı pelvise uzanıyor.
+SONUÇ: Dalak laserasyonu, hemoperitoneum. Rapor eden: Dr. {{PHYSICIAN_NAME|Selma Doruk}}.
+@@ n093 | radiology
+Ayakta direkt batın grafisi. {{PATIENT_NAME|Oğuz Haktan}}, {{AGE|14 yaşında}}. Sol alt kadrandan sağ üst kadrana uzanan kahve çekirdeği şeklinde dilate bağırsak ansı izlendi. Hava sıvı seviyeleri mevcut. Sigmoid volvulus ile uyumlu. {{DATE|03.11.2026}}.
+@@ n094 | radiology
+PA AKCİĞER GRAFİSİ. İstek: Çocuk Acil. Sağ akciğerde hiperaerasyon ve mediastende karşı tarafa kayma izlendi, ekspiryum grafisinde hava hapsi belirgin. Yabancı cisim aspirasyonu açısından klinik korelasyon önerilir. Hasta {{PATIENT_NAME|Ela Su Bilgin}}. Rapor: Dr. {{PHYSICIAN_NAME|Barış Tekin}}
+@@ n095 | radiology
+KRANİAL MR KONTRASTLI
+Klinik: sağ otitis media, baş ağrısı, ateş. Hasta {{PATIENT_NAME|Deniz Eroğlu}}, {{AGE|11 yaşında}}.
+Sağ temporal lobda periferik halka tarzı kontrast tutan 22 mm lezyon, difüzyon kısıtlaması gösteriyor. Mastoid hücrelerde sıvı. Beyin apsesi lehine. Sonuç: bulgular ile uyumlu, nöroşirürji değerlendirmesi önerilir. Rapor eden: Prof. Dr. {{PHYSICIAN_NAME|Gül Eren}}.
+@@ n096 | radiology
+Toraks BT anjiyografi: {{AGE|87 yaşında}} {{PATIENT_NAME|Kazım Özden}}. İnen aortada Stanford tip B diseksiyon flebi, aort çapı 5.2 cm. Sol ana pulmoner arter ve segment dallarında dolum defektleri, pulmoner emboli ile uyumlu. Plevral effüzyon yok. Karşılaştırma için önceki tetkik yok. {{DATE|09.11.2026}}.
+@@ n097 | radiology
+KRANİAL BT, kontrastsız. {{PATIENT_NAME|Arda Kılıç}}, {{AGE|10 yaşında}}. Bilinç değişikliği ile gelen çocuk. Parankimal dansite normal. Kanama, kitle etkisi ve midline şift yok. Ventriküller simetrik. Akut intrakraniyal patoloji izlenmedi. Dr. {{PHYSICIAN_NAME|Orkun Güler}}.
+@@ n098 | radiology
+USG: Karın sağ alt kadran. {{AGE|52 yaşında}} {{PATIENT_NAME|Metin Yavuz}}. Sağ böbrek çevresinde ve psoas komşuluğunda heterojen sıvı koleksiyonu izlendi, ayrıntılı değerlendirme için BT önerildi. Böbrek boyutları normal, hidronefroz yok.
+@@ n099 | radiology
+Karın MR enterografi. Hasta: {{PATIENT_NAME|Defne Ak}}. Jejunum ve çekum arasında fistül traktı, çevre ince bağırsak ansında segmental volvulus bulgusu, metalik materyale bağlı manyetik duyarlılık artefaktları izlendi. Hepatosteatoz. Rapor: Doç. Dr. {{PHYSICIAN_NAME|Ece Yıldırım}}.

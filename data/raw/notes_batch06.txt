@@ -1,0 +1,44 @@
+@@ n051 | outpatient
+HASTA KAYIT FORMU
+Ad Soyad: {{PATIENT_NAME|Zeynep Aksu}}    Doğum tarihi: {{DATE|03.04.1988}}
+Doğum yeri: {{LOCATION|Silifke/Mersin}}
+İkamet: {{LOCATION|Yenimahalle Mah. Gül Sok. No:14/3 Keçiören/Ankara}}
+Tel: {{PHONE|0312 555 40 18}}
+Şikayet: 2 haftadır süren öksürük, ateş yok. Akciğer grafisi normal. Kontrol {{DATE|28.11.2026}}.
+@@ n052 | outpatient
+hst {{PATIENT_NAME|ismail kurt}} {{AGE|71 y}} E. {{LOCATION|rize}}'den gelmis, kizi {{PATIENT_NAME|Ayten}} ile. nefes darligi 4 gundur. kizinin tel {{PHONE|0464 555 21 09}}. {{INSTITUTION|Rize Devlet Hastanesi}}'nde 2 gun yatmis, taburcu olunca buraya basvurmus. Dr. {{PHYSICIAN_NAME|Selin Arda}} gordu. ekokardiyografi istendi.
+@@ n053 | outpatient
+Sayın Meslektaşım,
+{{LOCATION|Siverek/Şanlıurfa}} ikametli {{PATIENT_NAME|Hüseyin Tunç}} ({{AGE|58 yaşında}}), 6 aydır süren yutma güçlüğü ile polikliniğimize başvurdu. Endoskopide distal özofagusta darlık saptandı, biyopsi alındı. Ayrıntılı değerlendirme için {{LOCATION|Ankara}}'daki ileri merkeze yönlendirilmiştir. Hastanın yakını {{PATIENT_NAME|Mahmut Tunç}} ile {{PHONE|0414 555 77 31}} numarasından görüşülebilir.
+Saygılarımla, Uzm. Dr. {{PHYSICIAN_NAME|Berna Öztürk}}
+@@ n054 | outpatient
+{{DATE|11.11.2026}} - KBB polikliniği
+{{PATIENT_NAME|Cemal Doğan}}, {{AGE|44 yaşında}}, erkek. {{LOCATION|Milas/Muğla}}'da çiftçi. 3 gündür sağ kulakta ağrı ve akıntı. Otoskopide timpanik membran hiperemik. Antibiyotik başlandı, {{DATE|18.11.2026}} tarihinde kontrole gelecek. Muayene eden: Dr. {{PHYSICIAN_NAME|Tolga Ersoy}}
+@@ n055 | outpatient
+Poliklinik notu. Hasta {{PATIENT_NAME|Havva Şimşek}}, {{AGE|36 yaşında}}. Sabah bulantısı, son adet {{DATE|02.10.2026}}. Eşi {{PATIENT_NAME|Ramazan Şimşek}} ile birlikte {{LOCATION|Nazilli}}'den geldi. Obstetrik ultrasonografi yapıldı, gebelik haftası uygun. Gebelikte demir takviyesi başlandı. Randevu: {{DATE|09.12.2026}}.
+@@ n056 | outpatient
+AMBULATUVAR NOT
+Hasta: {{PATIENT_NAME|Mustafa Yaman}}   Prot: {{ID_NUMBER|2026/118274}}
+Adres: {{LOCATION|Atatürk Cad. No:77 Tavşanlı/Kütahya}}
+Hasta {{AGE|67 yaşında}}, tip 2 diyabet. HbA1c 8.1. İlaç dozu artırıldı. {{LOCATION|Kütahya}}'daki dahiliye uzmanı da bu tedaviyi biliyor, kontrol orada yapılabilir. Dr. {{PHYSICIAN_NAME|Gülşah Türkmen}}
+@@ n057 | outpatient
+Hastanın anlatımına göre Karadeniz bölgesinde çay üretimi ile uğraşıyor, bu mevsimde omuz ağrısı artıyormuş. Hasta {{PATIENT_NAME|Nuri Çakır}}, {{AGE|53 yaşında}}, {{LOCATION|Of/Trabzon}} ilçesinden. Omuz MR istendi. Fizik tedavi önerildi. Dr. {{PHYSICIAN_NAME|Barış Kılıç}}
+@@ n058 | outpatient
+hasta danisti. isim: {{PATIENT_NAME|Ece Polat}} yas: {{AGE|29}} tel: {{PHONE|05325550912}}
+kayit {{LOCATION|Bolu/Mudurnu}} adresinden. baş ağrısı, migren öyküsü var. nöroloji bölümüne randevu verildi {{DATE|15.12.2026}}.
+@@ n059 | discharge
+TABURCULUK ÖZETİ
+{{INSTITUTION|Malatya Turgut Özal Üniversitesi Eğitim ve Araştırma Hastanesi}}
+Hasta adı: {{PATIENT_NAME|Fadime Karaca}}   Yaş: {{AGE|74}}   Dosya no: {{ID_NUMBER|PRT-2026-071123}}
+İkamet: {{LOCATION|Yeşilyurt/Malatya}}
+Yatış: {{DATE|01.11.2026}}   Taburcu: {{DATE|09.11.2026}}
+Tanı: kalça kırığı, opere edildi (hemiartroplasti). Postop 5. gün mobilize. Evde bakım için kızı {{PATIENT_NAME|Neslihan Karaca}} eğitildi, tel {{PHONE|0422 555 38 66}}. Kontrol 6 hf sonra Op. Dr. {{PHYSICIAN_NAME|Orhan Sezer}}.
+@@ n060 | discharge
+EPİKRİZ
+{{PATIENT_NAME|Koray Aydın}}, {{AGE|8 yaşında}}, {{LOCATION|Antakya/Hatay}} doğumlu, şimdi {{LOCATION|Silivri/İstanbul}}'da yaşıyor. Apandisit nedeniyle {{DATE|20.11.2026}} tarihinde opere edildi. Komplikasyon gelişmedi, {{DATE|23.11.2026}} tarihinde taburcu edildi. Annesi {{PATIENT_NAME|Dilek Aydın}} bilgilendirildi. Yara bakımı ve diyet önerileri verildi. Sorumlu hekim Op. Dr. {{PHYSICIAN_NAME|Kerem Başaran}}.
+@@ n061 | discharge
+Taburcu özeti - dahiliye servisi
+Hasta {{PATIENT_NAME|Mehmet Ali Özkan}} ({{AGE|82 yaşında}}) pnömoni tanısıyla 6 gün yattı. Antibiyoterapi ile düzeldi. Hasta {{LOCATION|Hınıs/Erzurum}} köyünde yalnız yaşıyor, kendi evine dönmesi uygun görülmedi, oğlu {{PATIENT_NAME|Selim Özkan}}'ın {{LOCATION|Kayseri}}'deki evine taburcu edildi. Oğlunun tel: {{PHONE|0352 555 90 14}}. Aile hekimine bildirim yapıldı.
+@@ n062 | discharge
+EPİKRİZ ÖZETİ
+Serebral palsi tanılı {{AGE|6 yaşında}} {{PATIENT_NAME|Elif Tosun}}, solunum yolu enfeksiyonu nedeniyle {{DATE|03.11.2026}}'de yatırıldı. Antibiyotik ve nebülizatör tedavisi sonrası {{DATE|10.11.2026}} tarihinde taburcu. Evde bakımı annesi {{PATIENT_NAME|Seda Tosun}} yapıyor. Aile {{LOCATION|Bulancak/Giresun}}'ta oturuyor, en yakın hastane uzak olduğu için acil durumda arama numarası {{PHONE|0454 555 12 40}} verildi. Çocuk nörolojisi kontrolü {{DATE|05.01.2027}}, Uzm. Dr. {{PHYSICIAN_NAME|Deniz Akbulut}}.

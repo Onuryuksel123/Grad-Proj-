@@ -1,0 +1,53 @@
+@@ n150 | outpatient
+Nöroloji poliklinik. Sayın {{PATIENT_NAME|Aysun Er}}, {{AGE|37 yaşında}}, ayda 3-4 kez tek taraflı zonklayıcı baş ağrısı, bulantı ve ışık hassasiyeti. Aura yok. Nörolojik muayene normal. Migren tanısı, profilaktik tedavi önerildi. Ağrı günlüğü tutacak. {{DATE|17.01.2027}} kontrol. Prof. Dr. {{PHYSICIAN_NAME|Bahadır Sönmez}}
+@@ n151 | outpatient
+Kardiyoloji. {{PATIENT_NAME|Kaplan}} Hanım çarpıntı şikayetiyle geldi, {{AGE|31 yaşında}}, kafein tüketimi yüksek. EKG normal sinüs ritmi, holter 24 saat. Tiroid fonksiyonları istendi. Ritim bozukluğu saptanmazsa kafein azaltılacak. Telefon: {{PHONE|0 507 555 12 98}}. Dr. {{PHYSICIAN_NAME|Güven Altun}}
+@@ n152 | outpatient
+Gastroenteroloji kontrol. {{PATIENT_NAME|Erkan Doğaner}}, {{AGE|45 yaşında}}. Reflü yakınması 6 aydır, PPI ile kısmi yanıt. Endoskopide özofajit evre B, H. pylori testi pozitif. Eradikasyon tedavisi başladı (14 gün), 8 hf sonra nefes testi. Dr. {{PHYSICIAN_NAME|Tülin Arıkan}}. Prot {{ID_NUMBER|2026/G-41227}}.
+@@ n153 | outpatient
+Romatoloji. {{PATIENT_NAME|Emine Yazgan}} {{AGE|53 yaşında}}, romatoid artrit, metotreksat 15 mg/hf ve folik asit. El eklemlerinde sabah tutukluğu 30 dk, DAS28 3.1. İlaç değişikliği yok, ALT ve kreatinin kontrolü 3 ay sonra. {{LOCATION|Pursaklar/Ankara}}'da yaşıyor. Dr. {{PHYSICIAN_NAME|Yücel Tan}}
+@@ n154 | outpatient
+Üroloji poliklinik. {{PATIENT_NAME|Mustafa Kemal Bozkurt}}, {{AGE|68 yaşında}}, gece 3-4 kez idrara kalkma ve zayıf idrar akımı. Prostat dijital rektal muayenede büyük, nodül yok. PSA 3.2. Alfa bloker başlandı, 3 ay sonra uroflowmetri. Hasta oğlu {{PATIENT_NAME|Doruk Bozkurt}} ile geldi. Dr. {{PHYSICIAN_NAME|Fatih Naz}}
+@@ n155 | outpatient
+Kadın doğum. {{PATIENT_NAME|Melis Aksu}}, {{AGE|24 yaşında}}, adet düzensizliği ve hirsutizm. Üç aydır adet görmemiş. Ultrasonografide polikistik over görünümü. Hormon paneli istendi, yaşam tarzı önerileri verildi. {{DATE|29.12.2026}} kontrol. Uzm. Dr. {{PHYSICIAN_NAME|Gülsüm Aras}}. Tel {{PHONE|0246 555 18 05}}.
+@@ n156 | outpatient
+Diyet ve beslenme danışmanlığı notu. Hasta düzenli egzersiz ve lif ağırlıklı beslenme konusunda bilgilendirildi. Günlük sıvı tüketimi 2 litre. Tuz alımının azaltılması önerildi. Sonraki görüşme 3 ay sonra.
+@@ n157 | outpatient
+Enfeksiyon hastalıkları. {{PATIENT_NAME|Rahmi Karaca}} {{AGE|39 yaşında}}, 2 haftadır ateş, gece terlemesi, eklem ağrısı. Köyde çiğ süt ve peynir tüketimi öyküsü, hayvancılık yapıyor. Wright aglütinasyon 1/320 pozitif. Bruselloz tanısı, doksisiklin ve rifampisin 6 hf. {{LOCATION|Siverek/Şanlıurfa}} köyü. Dr. {{PHYSICIAN_NAME|Ayten Uçar}}
+@@ n158 | discharge
+NÖROLOJİ TABURCU ÖZETİ
+{{INSTITUTION|Gaziantep Üniversitesi Şahinbey Araştırma ve Uygulama Hastanesi}}
+Hasta: {{PATIENT_NAME|Hamdi Çiftçi}}, {{AGE|64 yaşında}}. Sol MCA tıkanıklığı ile gelen hastaya mekanik trombektomi yapıldı, kanama gelişmedi. Yatışının 9. günü taburcu, {{DATE|25.11.2026}}. Sağ kolda hafif güç kaybı sürüyor, fizik tedavi planlandı. Kızı {{PATIENT_NAME|Ayşegül Çiftçi}} {{PHONE|0342 555 43 21}}. Dr. {{PHYSICIAN_NAME|Mehmet Emin Sarı}}
+@@ n159 | discharge
+Kardiyoloji epikriz. {{PATIENT_NAME|Necdet Aksoy}}, {{AGE|59 yaşında}}. Akut inferior miyokard infarktüsü, primer PCI ile RCA'ya stent. Seyir sorunsuz, {{DATE|04.12.2026}} taburcu. Çift antiagregan 12 ay, statin, beta bloker. Kardiyak rehabilitasyon önerildi. Eşi {{PATIENT_NAME|Zühal Aksoy}}, tel {{PHONE|0 212 555 87 40}}. Doç. Dr. {{PHYSICIAN_NAME|Erol Yıldırım}}
+@@ n160 | discharge
+Taburcu özeti: kalp yetmezliği alevlenmesi. {{PATIENT_NAME|Saadet Korkut}} {{AGE|77 yaşında}}. Diüretik ile 5 kg verdi, ödem gerilemiş. Günlük tartı, tuz kısıtlaması ve sıvı sınırlaması anlatıldı. {{LOCATION|Ödemiş/İzmir}}'te yaşıyor, aile hekimine bilgi verildi. Taburcu {{DATE|13.11.2026}}. Dr. {{PHYSICIAN_NAME|Cevdet Işık}}
+@@ n161 | discharge
+Damar cerrahisi epikriz. {{PATIENT_NAME|Kenan Üstün}}, {{AGE|51 yaşında}}, sol bacakta derin ven trombozu, 3 gün yatırıldı. Düşük molekül ağırlıklı heparin ve ardından rivaroksaban. Kompresyon çorabı önerildi. 3 ay sonra kontrol. Uzun uçak yolculuğu öyküsü. Prot {{ID_NUMBER|PRT-2026-092118}}. Dr. {{PHYSICIAN_NAME|Nergis Acar}}
+@@ n162 | discharge
+GASTROENTEROLOJİ EPİKRİZİ
+{{PATIENT_NAME|Adnan Güngör}} ({{AGE|63 yaşında}}), melena ve halsizlik ile başvurdu, hemoglobin 7.2. Endoskopide duodenal ülser, kanayan damar klip ile tedavi edildi, iki ünite eritrosit süspansiyonu verildi. İbuprofen kullanımı öyküsü var. Taburcu {{DATE|14.11.2026}}. Oğlu {{PATIENT_NAME|Alper Güngör}}'a ilaçlar anlatıldı.
+@@ n163 | discharge
+Doğum taburcu. {{PATIENT_NAME|Özge Tezcan}}, {{AGE|31 yaşında}}, elektif sezaryen {{DATE|18.11.2026}}. Bebek 3400 gr, Apgar 9. Anne yara yeri temiz, mobilize. {{DATE|21.11.2026}} taburcu. Kontrol 1 hf sonra, dikişler alınacak. Adres: {{LOCATION|Meram/Konya}}. Uzm. Dr. {{PHYSICIAN_NAME|Sevil Çınar}}
+@@ n164 | discharge
+GENEL CERRAHİ EPİKRİZ. {{PATIENT_NAME|Turgut Alp}}, {{AGE|66 yaşında}}. Sigmoid kolon tümörü nedeniyle sol hemikolektomi yapıldı ({{DATE|10.11.2026}}). Patoloji sonucu 2 hf sonra, onkoloji kontrolü planlandı. {{DATE|19.11.2026}} taburcu. Eşi {{PATIENT_NAME|Sevim Alp}} bakım konusunda bilgilendirildi. Op. Dr. {{PHYSICIAN_NAME|Vedat Işıklı}}
+@@ n165 | discharge
+Psikiyatri servisi taburcu notu. {{PATIENT_NAME|Gökhan Yıldız}}, {{AGE|31 yaşında}}, ağır depresif epizod nedeniyle 3 hf yattı, antidepresan başlandı, intihar düşüncesi geriledi. Ailesiyle görüşüldü, ilaçlar anne {{PATIENT_NAME|Nermin Yıldız}}'a teslim edildi. İlk poliklinik kontrolü {{DATE|22.12.2026}}. Acil durumda {{PHONE|0212 555 00 11}} aranacak. Dr. {{PHYSICIAN_NAME|Ceren Özdil}}
+@@ n166 | discharge
+KBB taburcu. {{PATIENT_NAME|Ada Yılmaz}}, {{AGE|6 yaşında}}, tekrarlayan tonsillit ve adenoid hipertrofi nedeniyle adenotonsillektomi yapıldı. Ağızdan beslenme 4 saat sonra başladı, aynı gün taburcu. Soğuk ve yumuşak gıdalar, 10 gün ağır aktivite yok. Babası {{PATIENT_NAME|Tamer Yılmaz}}, {{PHONE|0549 555 21 66}}. Dr. {{PHYSICIAN_NAME|Pınar Sağlam}}
+@@ n167 | radiology
+KOLON BT. İstek: genel cerrahi. {{PATIENT_NAME|Turgut Alp}}. Sigmoid kolonda 5 cm segmentte duvar kalınlaşması, lümende daralma, çevre yağ dokusunda yaygınlaşma. Paraaortik ve mezenterik 3 adet 8-10 mm lenf nodu. Karaciğerde metastaz saptanmadı. Rapor eden: Doç. Dr. {{PHYSICIAN_NAME|Yeşim Alkan}}.
+@@ n168 | radiology
+PET-BT. Hasta {{PATIENT_NAME|Zafer Tuna}}, {{AGE|55 yaşında}}. Sol akciğer üst lobdaki 22 mm nodülde belirgin FDG tutulumu, mediastende şüpheli tutulum yok. Karaciğer, sürrenal ve kemikte metastatik odak izlenmedi. Önceki BT: {{DATE|11.11.2026}}. Nükleer Tıp: Prof. Dr. {{PHYSICIAN_NAME|Hüseyin Gürel}}
+@@ n169 | radiology
+Üst batın USG. Karaciğer boyutu normal, parankim ekosu diffüz artmış, grade 2 yağlanma. Safra yolları doğal. Pankreas ve dalak normal. Sağ böbrekte 6 mm kortikal kist. Hasta {{PATIENT_NAME|Adnan Güngör}}. Dr. {{PHYSICIAN_NAME|Rabia Güneş}}.
+@@ n170 | radiology
+Prostat MR. {{PATIENT_NAME|Mustafa Kemal Bozkurt}}, {{AGE|68 yaşında}}. Prostat hacmi 62 cc, periferik zon sol posterolateralde 11 mm T2 hipointens, difüzyon kısıtlaması gösteren lezyon, PI-RADS 4. Kapsül aşımı yok. Seminal vezikül normal. Biyopsi önerilir. Rapor: Prof. Dr. {{PHYSICIAN_NAME|Selçuk Dinç}}.
+@@ n171 | radiology
+Panoramik grafi ve KIBT. {{PATIENT_NAME|Naz Yeşilyurt}}, {{AGE|27 yaşında}}. Sağ alt 38 numaralı diş mezioangüler gömülü, alt alveoler kanala yakın seyirli. 48 numaralı diş çıkmış. Periapikal lezyon yok. Diş çekimi öncesi bilgi için kullanılabilir. Dr. {{PHYSICIAN_NAME|Orhan Kaya}}.
+@@ n172 | radiology
+Memografi ve meme USG. {{PATIENT_NAME|Güler Ersoy}}, {{AGE|42 yaşında}}. Her iki memede heterojen yoğun fibroglandüler doku. Sağda saat 10 hizasında 9 mm iyi sınırlı oval solid lezyon, fibroadenom ile uyumlu, BI-RADS 3. 6 ay sonra kontrol. Rapor tarihi {{DATE|03.12.2026}}.
+@@ n173 | radiology
+Koroner BT anjiyografi. {{PATIENT_NAME|Necdet Aksoy}}. LAD proksimalde %40 kalsifik plak, RCA orta kesimde stent içi açık. Sirkumfleks normal. Kalsiyum skoru 312. Sol ventrikül fonksiyonu korunmuş. Cihaz: 128 kesit BT. Rapor: Dr. {{PHYSICIAN_NAME|Barış Ayvaz}}.
+@@ n174 | radiology
+Obstetrik USG (ikinci trimester detay). {{PATIENT_NAME|Özge Tezcan}}. 20 hafta ile uyumlu tek canlı fetüs. Kalp dört oda ve çıkış traktları normal. Sinir sistemi ve yüz yapıları normal. Plasenta posteriorda. Amniyon sıvısı normal. Anomali saptanmadı. {{DATE|02.07.2026}}. Uzm. Dr. {{PHYSICIAN_NAME|Hülya Aydoğdu}}.

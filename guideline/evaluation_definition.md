@@ -51,7 +51,7 @@ Bu nedenle **birincil metrik recall ve leak rate'tir**, F1 ikincildir. Raporlard
 ## 6. Veri bölmeleri
 
 - **Development (dev) seti:** çalışırken bakılan, hata analizi yapılan set.
-- **Test seti:** **10. haftada dondurulur** ve final değerlendirmesine kadar bir daha bakılmaz. Üzerinde hiçbir ayar yapılmaz.
+- **Test seti:** kurallar dondurulduktan sonra üretilir (bkz. Bölüm 10); üretilirken ve final değerlendirmesine kadar okunmaz, üzerinde hiçbir ayar yapılmaz.
 - Bölme not (dosya) düzeyindedir, aynı not iki sette bulunmaz.
 
 ## 7. Sentetik veri sınırlılığı
@@ -70,3 +70,12 @@ Betiği yazarken tanımın iki yerde açık bıraktığı durum fark edildi. Hen
 
 1. **Örtüşen ama hem türü hem sınırı farklı tahmin:** Wrong type sayılır (Bölüm 2'de sadece "sınırlar exact" yazıyordu). Miss değildir, çünkü gold varlıkla örtüşen bir tahmin vardır. Sızıntı olup olmadığı Bölüm 3'teki kurala göre ayrıca belirlenir.
 2. **Sızıntı kontrolünde boşluk karakterleri sayılmaz:** `Ahmet` ve `Yılmaz` ayrı ayrı maskelenmişse aradaki boşluk açıkta kalsa da sızıntı yoktur. Yalnızca boşluk olmayan karakterler kontrol edilir.
+
+## 10. Veri bölmeleri: kesin kurallar (14.12.2026, danışman geri bildirimi 25.11.2026)
+
+1. **n001–n050 kalıcı olarak geliştirme (dev) setidir.** Regex kuralları bu notlara bakılarak yazıldı; bu notlar hiçbir zaman test setine dönüştürülmez. Bu notlar üzerindeki sonuçlar raporlarda "dev" olarak etiketlenir.
+2. **Test notları kurallar dondurulduktan sonra üretilir** ve üretilirken (ve etiketlendikten sonra, final değerlendirmeye kadar) **okunmaz**. Etiketleme tek bir araçla otomatik yapılır; elle okuma yoktur.
+3. **Test notları dev notlarından farklı bir reçeteyle üretilir** (farklı araç veya istem, farklı şablon kaynağı). Aynı dil alışkanlıklarının iki sette de bulunması regex'i test setine de ayarlanmış kılar ve sonucu şişirir.
+4. **Her notun üretim süreci veri sözlüğüne yazılır** (`data/data_dictionary.csv`: `source` sütunu).
+5. **Sınama dizeleri (probes) kalıcıdır:** `eval/probes.jsonl` dosyası `eval/test_probes.py` ile her kural değişikliğinde koşulur. Yeni bir hata bulunduğunda dosyaya eklenir; dosya hata taksonomisinin omurgasıdır.
+6. **LOCATION uyarısı:** Dönem sonunda LOCATION örnek sayısı hâlâ azsa bu türün F1 değeri güvenilmez diye raporlanır.

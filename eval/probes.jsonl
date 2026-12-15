@@ -1,0 +1,26 @@
+{"id": "p001", "marked": "Tel: {{PHONE|532 123 45 67}}", "category": "phone_format", "origin": "kasim-2026 elle sinama", "known_miss": true}
+{"id": "p002", "marked": "T.C. {{ID_NUMBER|123 456 789 01}}", "category": "id_format", "origin": "kasim-2026 elle sinama", "known_miss": true}
+{"id": "p003", "marked": "Kontrol {{DATE|14 Eki 2026}} tarihinde", "category": "date_format", "origin": "kasim-2026 elle sinama", "known_miss": true}
+{"id": "p004", "marked": "Kontrol {{DATE|14 Ekim '26}} tarihinde", "category": "date_format", "origin": "kasim-2026 elle sinama", "known_miss": true}
+{"id": "p005", "marked": "Kontrol {{DATE|14.Ekim.2026}} tarihinde", "category": "date_format", "origin": "kasim-2026 elle sinama", "known_miss": true}
+{"id": "p006", "marked": "Tel: {{PHONE|0532-123-45-67}}", "category": "phone_format", "origin": "kasim-2026 elle sinama", "known_miss": false}
+{"id": "p007", "marked": "Kontrol {{DATE|14.10.2026}}'da yapıldı", "category": "date_format", "origin": "kasim-2026 elle sinama", "known_miss": false}
+{"id": "p008", "marked": "Tel: {{PHONE|+90 532 1234567}}", "category": "phone_format", "origin": "kasim-2026 elle sinama", "known_miss": false}
+{"id": "p009", "marked": "TA 140/90 mmHg", "category": "negative_clinical", "origin": "kasim-2026 elle sinama", "known_miss": false}
+{"id": "p010", "marked": "Kreatinin 10.2 mg/dL", "category": "negative_clinical", "origin": "kasim-2026 elle sinama", "known_miss": false}
+{"id": "p011", "marked": "Saat 14.30'da çağrıldı", "category": "negative_clinical", "origin": "kasim-2026 elle sinama", "known_miss": false}
+{"id": "p012", "marked": "barkod {{ID_NUMBER|20261107032015}} tetkikler gönderildi", "category": "id_format", "origin": "dev-seti n013 (A5, 25.11.2026 danisman karari)", "known_miss": true}
+{"id": "p013", "marked": "Tel: {{PHONE|(0532) 123 45 67}}", "category": "phone_format", "origin": "aralik-2026 yeni (gold kilavuzdan once yazildi)", "known_miss": true}
+{"id": "p014", "marked": "Tel: {{PHONE|5321234567}}", "category": "phone_format", "origin": "aralik-2026 yeni", "known_miss": true}
+{"id": "p015", "marked": "Tel: {{PHONE|05321234567}}", "category": "phone_format", "origin": "aralik-2026 yeni", "known_miss": false}
+{"id": "p016", "marked": "TEL:{{PHONE|0532 123 45 67}}'ye ulaşıldı", "category": "phone_format", "origin": "aralik-2026 yeni", "known_miss": false}
+{"id": "p017", "marked": "T.C. {{ID_NUMBER|12345678901}}", "category": "id_format", "origin": "aralik-2026 yeni", "known_miss": false}
+{"id": "p018", "marked": "Kontrol {{DATE|14 EKİM 2026}} tarihinde", "category": "date_format", "origin": "aralik-2026 yeni", "known_miss": true}
+{"id": "p019", "marked": "Kontrol {{DATE|14 / 10 / 2026}} tarihinde", "category": "date_format", "origin": "aralik-2026 yeni", "known_miss": true}
+{"id": "p020", "marked": "Kontrol {{DATE|14. 10. 2026}} tarihinde", "category": "date_format", "origin": "aralik-2026 yeni", "known_miss": true}
+{"id": "p021", "marked": "Kontrol {{DATE|Ekim 2026}}'da planlandı", "category": "date_format", "origin": "aralik-2026 yeni", "known_miss": false}
+{"id": "p022", "marked": "Kontrol Ekim ayında planlandı", "category": "negative_date", "origin": "aralik-2026 yeni (A1: tek basina ay etiketsiz)", "known_miss": false}
+{"id": "p023", "marked": "3 ay sonra kontrol, 2 hf sonra tekrar", "category": "negative_date", "origin": "aralik-2026 yeni (kural 4)", "known_miss": false}
+{"id": "p024", "marked": "Dosya no {{ID_NUMBER|45817}}", "category": "id_format", "origin": "aralik-2026 yeni", "known_miss": false}
+{"id": "p025", "marked": "TI-RADS 3, BI-RADS 4 ve ASA-2 sınıflaması", "category": "negative_clinical", "origin": "aralik-2026 yeni (kural 20)", "known_miss": false}
+{"id": "p026", "marked": "Kontrol {{DATE|8 aralik 2026}} tarihinde", "category": "date_format", "origin": "aralik-2026 yeni notlar n101 (kurallar bu notlara bakilarak yazilmadi)", "known_miss": true}
