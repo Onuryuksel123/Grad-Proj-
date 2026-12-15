@@ -1,0 +1,84 @@
+@@ t001 | outpatient
+{{DATE|14.02.2026}} tarihinde polikliniğe başvuran kurgusal hasta {{PATIENT_NAME|Ahmet Yılmaz}} ({{ID_NUMBER|P-10482}}), son iki haftadır devam eden baş ağrısı ve zaman zaman gelişen baş dönmesi şikâyetiyle değerlendirildi.
+@@ t002 | outpatient
+hasta {{PATIENT_NAME|ayşe demir}} ({{ID_NUMBER|P-10483}}) {{DATE|2026/03/05}} tarihinde halsizlik, yorgunluk ve iştahsızlık şikayeti ile başvurdu, fizik muayene sonrası laboratuvar tetkiki istendi.
+@@ t003 | outpatient
+Kurgusal hasta {{PATIENT_NAME|Mehmet Arslan}} ({{ID_NUMBER|P-10484}}), {{DATE|05-03-26}} tarihinde sağ diz ağrısı nedeniyle başvurdu; hastanın {{INSTITUTION|Hasan Bey Hastanesi}}'nde daha önce tedavi gördüğü belirtildi.
+@@ t004 | outpatient
+{{PATIENT_NAME|Elif Karaca}} ({{ID_NUMBER|P-10485}}), {{PHONE|0 (532) 111 22 33}} numaralı telefon üzerinden alınan randevuyla {{DATE|10.03.2026}} tarihinde polikliniğe başvurdu ve karın ağrısı şikâyetiyle değerlendirildi.
+@@ t005 | outpatient
+Kurgusal hasta {{PATIENT_NAME|Murat Şahin}} ({{ID_NUMBER|P-10486}}), {{DATE|12 Mart 2026}} tarihinde öksürük, boğaz ağrısı ve burun akıntısı yakınmalarıyla başvurdu; muayene sonrasında semptomatik tedavi önerildi.
+@@ t006 | outpatient
+{{PATIENT_NAME|zeynep kaya}} ({{ID_NUMBER|P-10487}}) {{DATE|15/03/2026}} tarihinde polikliniğe geldi, başvuru nedeni sistemde bulunmuyor, muayene bilgisi girilmemiş ve değerlendirme alanı boş bırakılmış.
+@@ t007 | outpatient
+Kurgusal hasta {{PATIENT_NAME|Can Özdemir}} ({{ID_NUMBER|P-10488}}), {{DATE|18.03.2026}} tarihinde başvurarak bel ağrısı şikâyetini bildirdi; hastanın önceki tedavisinin Kapadokya bölgesinde sürdürüldüğüne ilişkin ilgisiz bir not kaydedildi.
+@@ t008 | discharge
+Kurgusal hasta {{PATIENT_NAME|Fatma Aydın}} ({{ID_NUMBER|E-20591}}), {{DATE|11.02.2026}} tarihinde pnömoni ön tanısıyla yatırılarak takip edilmiş, klinik durumunun düzelmesi üzerine {{DATE|16.02.2026}} tarihinde taburcu edilmiştir.
+@@ t009 | discharge
+{{PATIENT_NAME|ali can}} ({{ID_NUMBER|E-20592}}) {{DATE|2026-02-20}} tarihinde karın ağrısı nedeniyle yatırıldı, yapılan değerlendirmede akut gastroenterit düşünüldü ve genel durumu iyi olarak taburcu edildi.
+@@ t010 | discharge
+Kurgusal hasta {{PATIENT_NAME|Selim Koç}} ({{ID_NUMBER|E-20593}}), {{DATE|22.02.2026}} tarihinde yatırılarak hipertansiyon açısından izlenmiş ve tedavi düzenlemesi sonrasında {{DATE|25.02.2026}} tarihinde taburcu edilmiştir.
+@@ t011 | discharge
+Hasta {{PATIENT_NAME|Nermin Polat}} ({{ID_NUMBER|E-20594}}), {{DATE|03/03/2026}} tarihinde idrar yolu enfeksiyonu tanısıyla yatırılmış, antibiyotik tedavisi sonrası klinik iyileşme sağlanarak taburcu edilmiştir; iletişim numarası {{PHONE|0532-444-55-66}} olarak kaydedilmiştir.
+@@ t012 | discharge
+Kurgusal hasta {{PATIENT_NAME|Burak Ergin}} ({{ID_NUMBER|E-20595}}), {{DATE|2026.03.08}} tarihinde göğüs ağrısı şikâyetiyle yatırılmış ancak epikriz tanısı ve taburculuk bilgisi sisteme aktarılmamıştır.
+@@ t013 | discharge
+hasta {{PATIENT_NAME|sevil aksoy}} ({{ID_NUMBER|E-20596}}) {{DATE|10 mart 2026}} da yatışı yapılmış, tedavi süreci tamamlanmış, taburcu edildiği yazıyor fakat taburculuk tarihi yok ve tanı alanı bos.
+@@ t014 | discharge
+Kurgusal hasta {{PATIENT_NAME|Deniz Korkmaz}} ({{ID_NUMBER|E-20597}}), {{DATE|14.03.2026}} tarihinde migren atağı nedeniyle kısa süreli gözlem amacıyla yatırılmış ve tedavi sonrasında klinik önerilerle taburcu edilmiştir; not içerisinde hasta öyküsüyle ilgisiz şekilde Rize-Artvin yolu ifadesi yer almaktadır.
+@@ t015 | radiology
+Kurgusal hasta {{PATIENT_NAME|Gökhan Yıldız}} ({{ID_NUMBER|R-30761}}) için {{DATE|05.02.2026}} tarihinde çekilen PA akciğer grafisinde belirgin akut kardiyopulmoner patoloji izlenmemiştir.
+@@ t016 | radiology
+hasta {{PATIENT_NAME|dilek türkmen}} ({{ID_NUMBER|R-30762}}) {{DATE|2026/02/12}} tarihinde çekilen kranial bt incelemesinde akut intrakraniyal kanama bulgusu saptanmamıştır.
+@@ t017 | radiology
+Kurgusal hasta {{PATIENT_NAME|Okan Güneş}} ({{ID_NUMBER|R-30763}}) için {{DATE|13-02-26}} tarihinde yapılan abdominal ultrasonografide karaciğer boyutları normal sınırlarda değerlendirilmiş, safra kesesinde belirgin patoloji görülmemiştir.
+@@ t018 | radiology
+Kurgusal hasta {{PATIENT_NAME|Esra Çelik}} ({{ID_NUMBER|R-30764}}), {{DATE|16.02.2026}} tarihinde yapılan lomber MR incelemesi için sisteme kaydedilmiştir ancak görüntüleme raporu ve radyolojik bulgu metni bulunmamaktadır.
+@@ t019 | radiology
+Kurgusal hasta {{PATIENT_NAME|Hakan Bulut}} ({{ID_NUMBER|R-30765}}) için {{DATE|2026.02.18}} tarihinde çekilen diz grafisinde kemik yapılarda belirgin akut patoloji saptanmamıştır; rapor iletişim telefonu {{PHONE|0-555-777-88-99}} şeklinde kaydedilmiştir.
+@@ t020 | radiology
+kurgusal hasta {{PATIENT_NAME|nilay taş}} ({{ID_NUMBER|R-30766}}) için {{DATE|20/02/2026}} tarihinde toraks bt çekilmiş ama rapor yok, bulgu girilmemiş, sonuç alanı boş bırakılmıştır.
+@@ t021 | radiology
+Kurgusal hasta {{PATIENT_NAME|Emre Şen}} ({{ID_NUMBER|R-30767}}) için {{DATE|22.02.2026}} tarihinde çekilen batın ultrasonografisinde belirgin patolojik bulgu tarif edilmemiştir; açıklama alanında hasta ile ilgisiz şekilde "Bursa-İzmir otoyolu" ifadesi yer almaktadır.
+@@ t022 | outpatient
+{{PATIENT_NAME|Kaya Demir}} (TC: {{ID_NUMBER|99100000112}}, tel: {{PHONE|0532 411 22 33}}, {{DATE|14.03.2026}}) sabah başlayan boğaz ağrısı ve hafif ateş şikayetiyle dahiliye polikliniğine başvurdu.
+@@ t023 | outpatient
+{{PATIENT_NAME|ahmet yılmaz}} tel {{PHONE|5358889900}} tarih {{DATE|2026/04/02}} baş dönmesi ve halsizlik var dedı bısey cıkmadı galiba.
+@@ t024 | outpatient
+{{PATIENT_NAME|Hasan}} Bey (protokol: {{ID_NUMBER|P-402}}, tel: {{PHONE|+90 (216) 555-0194}}, {{DATE|05.05.2026}}) bugün {{INSTITUTION|Hasan Bey Hastanesi}} polikliniğine efor dispnesi şikayetiyle tek başına geldi.
+@@ t025 | outpatient
+{{PATIENT_NAME|Zeynep Arslan}} (dosya: {{ID_NUMBER|D-8812}}, tel: {{PHONE|0541-700-18-45}}, {{DATE|19-06-2026}}) {{LOCATION|Maltepe}} sahilindeki yürüyüşten sonra sağ dizinde ağrı tarif ederek ortopedi muayenesine alındı.
+@@ t026 | outpatient
+--- (no: 000000, tel: --, tarih: --/--/----) kayıt sisteminde herhangi bir muayene bulgusu veya klinik ifade yer almamaktadır.
+@@ t027 | outpatient
+{{PATIENT_NAME|Elif Koç}} (TC: {{ID_NUMBER|99200000344}}, tel: {{PHONE|0505.329.74.10}}, {{DATE|2026.07.11}}) mevsimsel alerji nedeniyle kulak burun boğaz polikliniğinde değerlendirildi ve antihistaminik başlandı.
+@@ t028 | outpatient
+{{PATIENT_NAME|kadir çetin}} tel {{PHONE|0533 190 45 67}} tarıh {{DATE|08/08/2026}} uyku duzensızlıgı ıcın geldı kaydı eksık gıbı.
+@@ t029 | discharge
+{{PATIENT_NAME|Mert Aydın}} (TC: {{ID_NUMBER|99300000566}}, tel: {{PHONE|0539 612 88 01}}, yatış: {{DATE|10.02.2026}} - çıkış: {{DATE|13.02.2026}}) akut apandisit ön tanısıyla opere edilen hastanın postoperatif takibi stabil seyrederek şifa ile taburcu edildi.
+@@ t030 | discharge
+{{PATIENT_NAME|selin kara}} tel {{PHONE|5304451298}} tarıh {{DATE|2026-03-27}} servıs yatısı bıttı kontrol onerıldı ama not yarım kaldı.
+@@ t031 | discharge
+{{PATIENT_NAME|Hasan}} Bey (yatış no: {{ID_NUMBER|Y-109}}, tel: {{PHONE|+90 536 774 20 19}}, {{DATE|22.04.2026}}) yatış sürecinde {{INSTITUTION|Hasan Bey Kliniği}} ile karıştırılan epikriz formunda pnömoni tedavisi tamamlandı ve ayaktan kontrole çağrıldı.
+@@ t032 | discharge
+{{PATIENT_NAME|Burak Şahin}} (dosya: {{ID_NUMBER|E-3309}}, tel: {{PHONE|0544.819.30.52}}, {{DATE|03.06.2026}}) Kapadokya gezisi dönüşünde gelişen gastroenterit tablosu hidrasyon tedavisiyle gerileyince genel durum iyilik haliyle taburcu edildi.
+@@ t033 | discharge
+null (no: null, tel: null, tarih: null) ilgili epikriz alanında tanımlı bir tanı, tedavi veya taburculuk bilgisi bulunmamaktadır.
+@@ t034 | discharge
+{{PATIENT_NAME|Deniz Özkan}} (TC: {{ID_NUMBER|99400000788}}, tel: {{PHONE|(0212) 440 55 12}}, {{DATE|17.07.2026}}) renal kolik nedeniyle yatırılarak analjezik ve hidrasyon desteği verilen hasta ağrısız halde evine gönderildi.
+@@ t035 | discharge
+{{PATIENT_NAME|emre yildiz}} tel {{PHONE|0552 901 34 21}} tarıh {{DATE|15/09/2026}} yatıs sonrası cıkıs ozetı duzensız yazılmıs.
+@@ t036 | radiology
+{{PATIENT_NAME|Seda Polat}} (TC: {{ID_NUMBER|99500000900}}, tel: {{PHONE|0531 284 66 75}}, {{DATE|04.01.2026}}) çekilen posteroanterior akciğer grafisinde aktif infiltrasyon veya plevral efüzyon lehine bulgu saptanmadı.
+@@ t037 | radiology
+{{PATIENT_NAME|hakan aksoy}} tel {{PHONE|5386021944}} tarıh {{DATE|2026/05/18}} lomber mr raporu cıktı ama sonuc kısmı bos gorunuyor.
+@@ t038 | radiology
+{{PATIENT_NAME|Hasan}} Bey (çekim no: {{ID_NUMBER|R-774}}, tel: {{PHONE|+90 (534) 118-92-03}}, {{DATE|29.05.2026}}) radyoloji raporunda {{PATIENT_NAME|Hasan}} Bey İncelemesi şeklinde hatalı geçen batın ultrasonografisinde hepatosteatoz grade 1 izlendi.
+@@ t039 | radiology
+{{PATIENT_NAME|Aslı Korkmaz}} (dosya: {{ID_NUMBER|RAD-512}}, tel: {{PHONE|0542-553-81-20}}, {{DATE|12.06.2026}}) {{LOCATION|Erzurum}}'dan sevk edilen hastanın beyin BT incelemesinde akut kanama veya kitle lezyonu izlenmedi.
+@@ t040 | radiology
+bos (no: -, tel: -, tarih: -) radyoloji kaydında herhangi bir tetkik adı, organ bilgisi veya görüntüleme bulgusu mevcut değildir.
+@@ t041 | radiology
+{{PATIENT_NAME|Caner Yıldırım}} (TC: {{ID_NUMBER|99600001122}}, tel: {{PHONE|0507.492.15.88}}, {{DATE|2026.08.24}}) sol ayak bileği grafinde belirgin kırık hattı veya dislokasyon görülmedi.
+@@ t042 | radiology
+{{PATIENT_NAME|tugba celık}} tel {{PHONE|0537 731 08 49}} tarıh {{DATE|21/10/2026}} toraks bt ıstendı fılm sıstemde gorunmuyor.
